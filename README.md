@@ -59,12 +59,12 @@ step and do not need an internet connection.
 
 The example below compares our product-sum multiplier with TFHE-rs at
 128 bits, using one and 64 threads. Each case includes one warm-up followed
-by five measured runs. Run it from `code/`, and adjust the thread counts to
+by ten measured runs. Run it from `code/`, and adjust the thread counts to
 the CPUs available on your machine:
 
 ```sh
 sh run.sh bench --research --methods hybrid-grouped-rev-ld tfhe-rs-ks28 \
-    --widths 128 --threads 1 64 --repetitions 5 --warmup 1 --output ../results/my-run
+    --widths 128 --threads 1 64 --repetitions 10 --warmup 1 --output ../results/my-run
 ```
 
 Please choose a new output directory for each experiment. Before timing, the
@@ -78,6 +78,9 @@ analysis assumptions described in the paper. You can add `--dry-run` to
 inspect the schedules and estimates without running the benchmarks.
 For comparisons with configurations that miss the failure screen,
 `--allow-failing-screen` permits the run and labels these cases in the results.
+The BFV adaptation at W=256 and TFHE-rs with KS (3,5) miss the screen (Table 5),
+so measuring them as in the paper needs this flag. The paper's timings were all
+measured with it.
 
 ### Choosing a method
 
@@ -102,16 +105,21 @@ each directory to the corresponding tables and figures in the paper.
 
 | Directory under `results/` | Contents | Paper |
 | --- | --- | --- |
-| `main/` | Our methods, TFHE-rs, Shokri-Tsoutsos with the paper's parameters, and the BFV adaptation | Tables 1, 7, Fig. 5 |
-| `mvb/`, `bernard/`, `trifan/`, `parmesan/` | MVB variants and additional comparisons | Tables 1, 7, Fig. 5 |
-| `bfv/`, `st-sign/` | BFV adaptation with the re-encoding PBS (4,10), and both Shokri-Tsoutsos sets with the sign read. These override the BFV and Shokri-Tsoutsos rows of `main/`, which are kept for reference, and the earlier retuned set `st688/`, which is only in the [anonymous repository](https://anonymous.4open.science/r/CxC_TFHE-BFE6). `bfv/w256-wrong-product/` holds an earlier BFV run at W=256 whose seven multiplications include one wrong product (`clot-bfv-w256-t2/raw/w256-random-r2.json`). It is not used for the timings | Tables 1, 7, Fig. 5 |
-| `controls/`, `planner/` | Stage breakdown and controls | Table 8 |
+| [`pooled/`](results/pooled/README.md) | Individual timings, exclusions, checks and pooled results | Tables 1, 7, 9, S1, S2 and Fig. 5 |
+| `pooled/stages/` | Ten timed runs per variant with operation counts and stage times | Table 8 |
+| `main/`, `mvb/`, `bernard/`, `trifan/`, `parmesan/`, `bfv/`, `st-sign/`, `controls/`, `planner/` | Original run records, schedules and operation counts | Reference data |
 | `estimates/` | Failure estimates of our configurations, on the measured schedules | Tables 5, 9, S3 |
 | `limit-sweep/` | Sweep of the limit L on linear digits | Fig. 4 |
 | `noise/` | Errors of decrypted intermediate ciphertexts. `noise/st/` holds those of the Shokri-Tsoutsos reconstruction (`python3 analyze.py`). Raw samples of `noise/st/` (6 MB) are only in the [anonymous repository](https://anonymous.4open.science/r/CxC_TFHE-BFE6). | Table 6, Section S3 |
 | `security/` | Lattice-estimator inputs and outputs | Table 3 |
 
-Each case directory, named `<method>-w<W>-t<T>/`, contains its raw timings
+The main comparison uses 4,363 runs across 434 configurations. Every configuration
+has at least ten retained runs. [Timing measurements and exclusions](results/pooled/README.md)
+lists the exclusion decisions, the effect on the results and the files used in Table 8.
+
+`bfv/w256-wrong-product/` holds an earlier BFV run at W=256 whose seven multiplications include one wrong product (`clot-bfv-w256-t2/raw/w256-random-r2.json`). It is not used for the timings.
+
+In the original records, each case directory, named `<method>-w<W>-t<T>/`, contains its raw timings
 and schedule, together with a `run.json` record of the command, environment,
 and failure estimate. The `summary.csv` files report the mean and standard
 deviation for each case, excluding the warm-up.
@@ -130,9 +138,18 @@ multiplications. From the repository root, run:
 cd paper-scripts && make check
 ```
 
-This command regenerates the figure data, Tables 5, 6, 7, 9, S1, S2, S3, and S4
+This command checks the individual timings against the pooled means and sample standard
+deviations. It regenerates the figure data and Tables 5, 6, 7, 8, 9, S1, S2, S3, and S4
 (the last two with `supp_tables.py`). It then compares the generated files byte for byte with
 the reference files in [`paper-scripts/expected/`](paper-scripts/expected/).
+
+To reproduce the statistical tests in Section S2, run `make noise-stats` in
+`paper-scripts/` with NumPy, SciPy and Matplotlib installed. We tested this
+command with versions 2.3.5, 1.16.3 and 3.10.6, respectively. It checks all
+29 variance ratios and writes the statistics and normal Q–Q plots to
+`out/noise-stats/`. For Table 6, both scripts recompute the variances before
+key switching on the recorded product-sum schedules. The intermediate errors
+come from multiplications with separately prepared operands.
 
 From `paper-scripts/`, you can also run `make sweep` to recompute the sweep in
 Figure 4 (this takes several minutes), or `python3 scaled_estimate.py` to
@@ -146,7 +163,7 @@ recorded constants). The calibrated BFV interval at W=256 (Section 6.3) is also 
 recorded constant. `failure_table.py` writes Table 5, with our estimates recomputed on the measured schedules
 (`estimates/`). The retuned Shokri-Tsoutsos set was found with
 `code/analysis/st-retune-search/localsearch1024.py` (and `localsearch.py` for
-N=2048). For `bernard-*` cases, the `whole_product_log2_estimate` column
+N=2048). For `bernard-*` cases in the original campaign records, the `whole_product_log2_estimate` column
 of `summary.csv` holds the identical-operand value. Table 5 lists the
 separate-operand value, the worst over the seven thread counts. For our methods,
 this column holds the runner's estimate, which predates the exact second moments

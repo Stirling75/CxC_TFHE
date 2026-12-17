@@ -1,6 +1,7 @@
 # Regenerate the paper's figure data and tables from ../results.
 # Usage: make            (figure data and tables, python3 only)
 #        make check      (compare against the data used in the paper)
+#        make noise-stats (statistical checks and normal Q-Q plots for Table 6)
 #        make sweep      (recompute the limit sweep of Figure 4, several minutes)
 #        make extra      (model values quoted in the text, several minutes)
 PY ?= python3
@@ -16,6 +17,7 @@ table:
 
 breakdown:
 	$(PY) breakdown_data.py
+	$(PY) stage_table.py
 
 estimates:
 	$(PY) estimates.py
@@ -31,6 +33,10 @@ mvb:
 
 noise:
 	$(PY) noise_table.py
+
+.PHONY: noise-stats
+noise-stats: noise
+	$(PY) noise_stats.py
 
 limit:
 	$(PY) limit_csv.py
@@ -49,6 +55,7 @@ threads: data
 	$(PY) threads_table.py out/data out/threads-table.tex
 
 check: all
+	$(PY) ../results/pooled/verify.py
 	@sh compare.sh
 
 clean:

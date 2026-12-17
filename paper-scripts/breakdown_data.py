@@ -1,5 +1,7 @@
-"""Export the phase timings of results/main (warm-up excluded) and the
-restoration PBS counts, with results/planner for the 4-bit control."""
+"""Reproduce the auxiliary breakdown plots from the original run records.
+The current paper reads Table 8 from stage_table.py. The unused plot data
+are retained for compatibility with the figure source tree.
+"""
 import csv, json
 from pathlib import Path
 

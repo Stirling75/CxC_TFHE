@@ -18,7 +18,9 @@ class CampaignTests(unittest.TestCase):
     def test_clot_bfv_passes_each_width_without_unconditional_approval(self):
         for width in CATALOG["clot-bfv"]["widths"]:
             record = resolve("clot-bfv", width)
-            self.assertLess(record["analysis"]["raw_log2_union"], -128)
+            if width < 256:
+                self.assertLess(record["analysis"]["raw_log2_union"], -128)
+                self.assertTrue(record["failure_target_met"])
             self.assertFalse(record["whole_multiplier_approved"])
             self.assertEqual(record["analysis"]["events"],
                              sum(f["count"] for f in record["analysis"]["families"].values()))
@@ -45,7 +47,10 @@ class CampaignTests(unittest.TestCase):
 
     def test_clot_w256_is_labelled_as_missing_the_target(self):
         record = resolve("clot-bfv", 256)
-        self.assertLess(record["analysis"]["raw_log2_union"], -128)
+        # Failure table of the paper: the other events of W=256 already give about 2^-2.4, above the
+        # calibrated correlated-quotient estimate 2^-52..2^-41.6.
+        self.assertGreater(record["analysis"]["raw_log2_union"], -128)
+        self.assertAlmostEqual(record["whole_product_log2_estimate"], -2.4, delta=0.05)
         self.assertFalse(record["failure_target_met"])
         self.assertTrue(record["screen_failed"])
         self.assertTrue(resolve("clot-bfv", 128)["failure_target_met"])
@@ -67,10 +72,21 @@ class CampaignTests(unittest.TestCase):
         self.assertNotIn("--parameters", command)
 
     def test_library_methods_are_labelled_but_never_blocked(self):
-        for method, width in (("tfhe-rs", 16), ("trifan", 256), ("parmesan", 32)):
+        for method, width in (("trifan", 256), ("parmesan", 32)):
             record = resolve(method, width)
             self.assertFalse(record["failure_target_met"])
             self.assertFalse(record["screen_failed"])
+
+    def test_tfhe_rs_library_key_switch_is_screened_and_misses_the_target(self):
+        # Failure table of the paper: TFHE-rs with its library key switch (3,5) misses 2^-128 at every
+        # width under the same model as the other methods, so the runner blocks it unless
+        # --allow-failing-screen is given; KS (2,8) meets the target.
+        for width in CATALOG["tfhe-rs"]["widths"]:
+            record = resolve("tfhe-rs", width)
+            self.assertFalse(record["failure_target_met"])
+            self.assertTrue(record["screen_failed"])
+            self.assertTrue(resolve("tfhe-rs-ks28", width)["failure_target_met"])
+        self.assertAlmostEqual(resolve("tfhe-rs", 16)["whole_product_log2_estimate"], -120.8, delta=0.05)
 
     def test_failing_screen_blocks_unless_explicitly_allowed(self):
         from campaign import run

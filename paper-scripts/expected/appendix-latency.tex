@@ -1,5 +1,5 @@
 \section{Latency Table}\label{app:latency}
-Tables~\ref{tab:latency} and~\ref{tab:latency-wide} list the mean latency of every method of the main comparison, for all widths and numbers of threads of Section~\ref{subsec:setup}. Figure~\ref{fig:overview} plots parts of them. The rows of Table~\ref{tab:breakdown} come from a separate run with per-stage timing, so their totals differ slightly.
+Tables~\ref{tab:latency} and~\ref{tab:latency-wide} list the mean latency of all methods of the main comparison (TFHE-rs~\cite{tfhe_rs}, Shokri and Tsoutsos~\cite{shokri2026accelerating}, Bernard et al.~\cite{bernard2026lownoise}, Trifan et al.~\cite{trifan2023arithmetic}, PARMESAN~\cite{klemsa2023parmesan}, and our BFV adaptation of Chillotti et al.~\cite{chillotti2021improved}), for all widths and numbers of threads of Section~\ref{subsec:setup}. Figure~\ref{fig:overview} plots parts of them.
 \begin{table}[p]
 \centering
 \small
@@ -15,53 +15,53 @@ Method & 1 & 2 & 4 & 8 & 16 & 32 & 64 \\
 \midrule[0.8pt]
 \rowcolor{black!8}\multicolumn{8}{@{}l}{\textbf{$W=16$}} \\
 \midrule
-Ours, product-sum & $1.23$ & $0.641$ & $0.369$ & $0.203$ & $0.161$ & $0.155$ & $0.185$ \\
-Ours, chunk-product & $1.11$ & $\mathbf{0.568}$ & $0.332$ & $0.197$ & $0.154$ & $0.166$ & $0.182$ \\
-Ours+MVB, product-sum$^\dagger$ & $1.23$ & $0.641$ & $0.373$ & $0.204$ & $0.150$ & $0.163$ & $0.177$ \\
-Ours+MVB, chunk-product$^\dagger$ & $1.10$ & $0.571$ & $0.331$ & $0.199$ & $0.155$ & $0.163$ & $0.174$ \\
-Shokri--Tsoutsos, retuned & $\mathbf{1.10}$ & $0.585$ & $\mathbf{0.304}$ & $\mathbf{0.178}$ & $\mathbf{0.128}$ & $\mathbf{0.118}$ & $\mathbf{0.133}$ \\
-Bernard et al., KS $(3,6)^\dagger$ & $1.21$ & $0.628$ & $0.447$ & $0.260$ & $0.202$ & $0.197$ & $0.182$ \\
-TFHE-rs, KS $(2,8)$ & $1.91$ & $1.00$ & $0.588$ & $0.323$ & $0.228$ & $0.187$ & $0.209$ \\
-BFV adaptation & $3.25$ & $1.71$ & $1.02$ & $0.677$ & $0.602$ & $0.670$ & $0.676$ \\
+Ours, product-sum & $1.22$ & $0.639$ & $0.369$ & $0.203$ & $0.152$ & $0.159$ & $0.184$ \\
+Ours, chunk-product & $1.10$ & $0.569$ & $0.332$ & $0.199$ & $0.164$ & $0.165$ & $0.185$ \\
+Ours+MVB, product-sum$^\dagger$ & $1.22$ & $0.639$ & $0.370$ & $0.203$ & $0.159$ & $0.162$ & $0.184$ \\
+Ours+MVB, chunk-product$^\dagger$ & $\mathbf{1.10}$ & $\mathbf{0.568}$ & $0.333$ & $0.199$ & $0.167$ & $0.163$ & $0.179$ \\
+Shokri--Tsoutsos, retuned & $1.11$ & $0.592$ & $\mathbf{0.309}$ & $\mathbf{0.180}$ & $\mathbf{0.119}$ & $\mathbf{0.119}$ & $\mathbf{0.128}$ \\
+Bernard et al., KS $(3,6)^\dagger$ & $1.19$ & $0.629$ & $0.446$ & $0.259$ & $0.193$ & $0.186$ & $0.184$ \\
+TFHE-rs, KS $(2,8)$ & $1.91$ & $1.01$ & $0.587$ & $0.323$ & $0.227$ & $0.189$ & $0.196$ \\
+BFV adaptation & $3.26$ & $1.74$ & $1.02$ & $0.681$ & $0.604$ & $0.662$ & $0.658$ \\
 \cmidrule(l){1-8}
-Shokri--Tsoutsos, paper & $0.851$ & $0.452$ & $0.238$ & $0.137$ & $0.100$ & $0.100$ & $0.102$ \\
-Bernard et al., paper$^\dagger$ & $1.14$ & $0.594$ & $0.425$ & $0.250$ & $0.182$ & $0.183$ & $0.185$ \\
-TFHE-rs, KS $(3,5)$ & $1.80$ & $0.941$ & $0.555$ & $0.307$ & $0.219$ & $0.182$ & $0.200$ \\
-Trifan et al. & $4.73$ & $2.52$ & $1.44$ & $0.931$ & $0.700$ & $0.742$ & $0.783$ \\
-PARMESAN & $9.43$ & $5.04$ & $2.61$ & $1.51$ & $0.892$ & $0.516$ & $0.647$ \\
+Shokri--Tsoutsos, paper & $0.855$ & $0.458$ & $0.239$ & $0.139$ & $0.097$ & $0.099$ & $0.112$ \\
+Bernard et al., paper$^\dagger$ & $1.13$ & $0.593$ & $0.423$ & $0.248$ & $0.183$ & $0.178$ & $0.174$ \\
+TFHE-rs, KS $(3,5)$ & $1.79$ & $0.945$ & $0.557$ & $0.308$ & $0.221$ & $0.171$ & $0.184$ \\
+Trifan et al. & $4.68$ & $2.55$ & $1.44$ & $0.952$ & $0.706$ & $0.743$ & $0.771$ \\
+PARMESAN & $9.31$ & $4.94$ & $2.61$ & $1.53$ & $0.892$ & $0.507$ & $0.657$ \\
 \midrule[0.8pt]
 \rowcolor{black!8}\multicolumn{8}{@{}l}{\textbf{$W=32$}} \\
 \midrule
-Ours, product-sum & $2.54$ & $1.31$ & $0.758$ & $0.427$ & $0.252$ & $\mathbf{0.198}$ & $0.233$ \\
-Ours, chunk-product & $2.48$ & $1.28$ & $0.744$ & $0.448$ & $0.268$ & $0.251$ & $0.267$ \\
-Ours+MVB, product-sum$^\dagger$ & $2.54$ & $1.31$ & $0.760$ & $0.428$ & $\mathbf{0.246}$ & $0.207$ & $\mathbf{0.229}$ \\
-Ours+MVB, chunk-product$^\dagger$ & $\mathbf{2.34}$ & $\mathbf{1.20}$ & $\mathbf{0.702}$ & $\mathbf{0.420}$ & $0.264$ & $0.226$ & $0.255$ \\
-Shokri--Tsoutsos, retuned & $3.85$ & $1.99$ & $1.02$ & $0.575$ & $0.367$ & $0.257$ & $0.285$ \\
-Bernard et al., KS $(3,6)^\dagger$ & $4.96$ & $2.56$ & $1.41$ & $0.793$ & $0.482$ & $0.338$ & $0.359$ \\
-TFHE-rs, KS $(2,8)$ & $7.60$ & $3.89$ & $2.11$ & $1.15$ & $0.634$ & $0.414$ & $0.434$ \\
-BFV adaptation & $7.31$ & $3.76$ & $2.27$ & $1.55$ & $1.15$ & $1.18$ & $1.20$ \\
+Ours, product-sum & $2.53$ & $1.30$ & $0.764$ & $0.432$ & $\mathbf{0.249}$ & $\mathbf{0.197}$ & $\mathbf{0.241}$ \\
+Ours, chunk-product & $2.48$ & $1.28$ & $0.748$ & $0.449$ & $0.280$ & $0.228$ & $0.275$ \\
+Ours+MVB, product-sum$^\dagger$ & $2.53$ & $1.31$ & $0.767$ & $0.428$ & $0.260$ & $0.198$ & $0.243$ \\
+Ours+MVB, chunk-product$^\dagger$ & $\mathbf{2.33}$ & $\mathbf{1.20}$ & $\mathbf{0.701}$ & $\mathbf{0.420}$ & $0.260$ & $0.218$ & $0.250$ \\
+Shokri--Tsoutsos, retuned & $3.92$ & $2.02$ & $1.04$ & $0.586$ & $0.359$ & $0.259$ & $0.287$ \\
+Bernard et al., KS $(3,6)^\dagger$ & $4.89$ & $2.55$ & $1.42$ & $0.792$ & $0.471$ & $0.361$ & $0.360$ \\
+TFHE-rs, KS $(2,8)$ & $7.62$ & $3.91$ & $2.11$ & $1.15$ & $0.634$ & $0.412$ & $0.429$ \\
+BFV adaptation & $7.36$ & $3.85$ & $2.29$ & $1.57$ & $1.16$ & $1.13$ & $1.19$ \\
 \cmidrule(l){1-8}
-Shokri--Tsoutsos, paper & $2.99$ & $1.55$ & $0.794$ & $0.446$ & $0.290$ & $0.206$ & $0.229$ \\
-Bernard et al., paper$^\dagger$ & $4.67$ & $2.42$ & $1.35$ & $0.756$ & $0.444$ & $0.313$ & $0.341$ \\
-TFHE-rs, KS $(3,5)$ & $7.17$ & $3.66$ & $1.98$ & $1.10$ & $0.599$ & $0.370$ & $0.407$ \\
-Trifan et al. & $18.5$ & $9.78$ & $5.25$ & $3.20$ & $2.08$ & $1.51$ & $1.79$ \\
-PARMESAN & $34.2$ & $17.7$ & $9.18$ & $5.25$ & $3.03$ & $1.79$ & $1.78$ \\
+Shokri--Tsoutsos, paper & $3.01$ & $1.57$ & $0.805$ & $0.453$ & $0.278$ & $0.207$ & $0.231$ \\
+Bernard et al., paper$^\dagger$ & $4.65$ & $2.41$ & $1.35$ & $0.757$ & $0.444$ & $0.325$ & $0.339$ \\
+TFHE-rs, KS $(3,5)$ & $7.06$ & $3.66$ & $1.99$ & $1.10$ & $0.613$ & $0.378$ & $0.413$ \\
+Trifan et al. & $18.3$ & $9.81$ & $5.27$ & $3.23$ & $2.09$ & $1.51$ & $1.76$ \\
+PARMESAN & $33.7$ & $17.7$ & $9.18$ & $5.27$ & $3.01$ & $1.80$ & $1.73$ \\
 \midrule[0.8pt]
 \rowcolor{black!8}\multicolumn{8}{@{}l}{\textbf{$W=64$}} \\
 \midrule
-Ours, product-sum & $5.23$ & $\mathbf{2.67}$ & $\mathbf{1.54}$ & $0.867$ & $0.509$ & $\mathbf{0.315}$ & $0.347$ \\
-Ours, chunk-product & $6.22$ & $3.22$ & $1.81$ & $1.01$ & $0.616$ & $0.404$ & $0.419$ \\
-Ours+MVB, product-sum$^\dagger$ & $\mathbf{5.20}$ & $2.68$ & $1.54$ & $\mathbf{0.865}$ & $\mathbf{0.505}$ & $0.317$ & $\mathbf{0.345}$ \\
-Ours+MVB, chunk-product$^\dagger$ & $5.54$ & $2.82$ & $1.61$ & $0.913$ & $0.558$ & $0.366$ & $0.375$ \\
-Shokri--Tsoutsos, retuned & $14.0$ & $7.28$ & $3.70$ & $2.08$ & $1.16$ & $0.735$ & $0.637$ \\
-Bernard et al., KS $(3,6)^\dagger$ & $18.2$ & $9.31$ & $4.91$ & $2.74$ & $1.58$ & $0.935$ & $0.909$ \\
-TFHE-rs, KS $(2,8)$ & $29.9$ & $15.3$ & $7.98$ & $4.35$ & $2.30$ & $1.35$ & $1.25$ \\
-BFV adaptation & $17.0$ & $8.50$ & $5.09$ & $3.43$ & $2.53$ & $2.12$ & $2.18$ \\
+Ours, product-sum & $5.20$ & $2.68$ & $1.55$ & $\mathbf{0.867}$ & $\mathbf{0.492}$ & $0.307$ & $0.342$ \\
+Ours, chunk-product & $6.19$ & $3.22$ & $1.82$ & $1.01$ & $0.623$ & $0.407$ & $0.414$ \\
+Ours+MVB, product-sum$^\dagger$ & $\mathbf{5.19}$ & $\mathbf{2.67}$ & $\mathbf{1.54}$ & $0.872$ & $0.495$ & $\mathbf{0.289}$ & $\mathbf{0.334}$ \\
+Ours+MVB, chunk-product$^\dagger$ & $5.55$ & $2.84$ & $1.62$ & $0.922$ & $0.544$ & $0.347$ & $0.381$ \\
+Shokri--Tsoutsos, retuned & $14.1$ & $7.37$ & $3.76$ & $2.11$ & $1.16$ & $0.734$ & $0.636$ \\
+Bernard et al., KS $(3,6)^\dagger$ & $18.0$ & $9.31$ & $4.94$ & $2.73$ & $1.59$ & $0.925$ & $0.913$ \\
+TFHE-rs, KS $(2,8)$ & $29.8$ & $15.4$ & $8.00$ & $4.35$ & $2.29$ & $1.35$ & $1.25$ \\
+BFV adaptation & $16.7$ & $8.69$ & $5.07$ & $3.49$ & $2.54$ & $2.11$ & $2.20$ \\
 \cmidrule(l){1-8}
-Shokri--Tsoutsos, paper & $11.1$ & $5.72$ & $2.90$ & $1.61$ & $0.920$ & $0.564$ & $0.498$ \\
-Bernard et al., paper$^\dagger$ & $17.0$ & $8.79$ & $4.69$ & $2.62$ & $1.47$ & $0.839$ & $0.854$ \\
-TFHE-rs, KS $(3,5)$ & $28.0$ & $14.4$ & $7.52$ & $4.15$ & $2.18$ & $1.25$ & $1.17$ \\
-Trifan et al. & $73.9$ & $38.6$ & $20.2$ & $11.9$ & $7.07$ & $4.59$ & $4.07$ \\
+Shokri--Tsoutsos, paper & $11.2$ & $5.79$ & $2.95$ & $1.64$ & $0.911$ & $0.568$ & $0.500$ \\
+Bernard et al., paper$^\dagger$ & $17.0$ & $8.82$ & $4.69$ & $2.60$ & $1.47$ & $0.881$ & $0.870$ \\
+TFHE-rs, KS $(3,5)$ & $28.0$ & $14.5$ & $7.57$ & $4.15$ & $2.18$ & $1.27$ & $1.18$ \\
+Trifan et al. & $73.1$ & $38.6$ & $20.1$ & $11.9$ & $6.99$ & $4.58$ & $4.03$ \\
 \bottomrule
 \end{tabular}
 \end{table}
@@ -80,35 +80,35 @@ Method & 1 & 2 & 4 & 8 & 16 & 32 & 64 \\
 \midrule[0.8pt]
 \rowcolor{black!8}\multicolumn{8}{@{}l}{\textbf{$W=128$}} \\
 \midrule
-Ours, product-sum & $12.9$ & $6.59$ & $3.72$ & $2.09$ & $1.17$ & $0.747$ & $0.688$ \\
-Ours, chunk-product & $17.5$ & $8.99$ & $4.93$ & $2.77$ & $1.54$ & $0.997$ & $0.936$ \\
-Ours+MVB, product-sum$^\dagger$ & $\mathbf{11.9}$ & $\mathbf{6.09}$ & $\mathbf{3.45}$ & $\mathbf{1.93}$ & $\mathbf{1.10}$ & $\mathbf{0.713}$ & $\mathbf{0.632}$ \\
-Ours+MVB, chunk-product$^\dagger$ & $14.2$ & $7.28$ & $4.08$ & $2.29$ & $1.30$ & $0.844$ & $0.802$ \\
-Shokri--Tsoutsos, retuned & $53.4$ & $27.8$ & $14.1$ & $7.91$ & $4.18$ & $2.39$ & $1.97$ \\
-Bernard et al., KS $(3,6)^\dagger$ & $68.6$ & $35.3$ & $18.3$ & $10.1$ & $5.70$ & $3.30$ & $2.90$ \\
-TFHE-rs, KS $(2,8)$ & $118$ & $60.5$ & $31.0$ & $16.9$ & $8.81$ & $5.12$ & $4.52$ \\
-BFV adaptation & $36.6$ & $18.5$ & $10.9$ & $7.37$ & $5.41$ & $4.56$ & $4.28$ \\
+Ours, product-sum & $12.9$ & $6.64$ & $3.75$ & $2.09$ & $1.17$ & $0.735$ & $0.699$ \\
+Ours, chunk-product & $17.5$ & $9.01$ & $4.98$ & $2.77$ & $1.54$ & $1.02$ & $0.937$ \\
+Ours+MVB, product-sum$^\dagger$ & $\mathbf{11.8}$ & $\mathbf{6.06}$ & $\mathbf{3.44}$ & $\mathbf{1.93}$ & $\mathbf{1.09}$ & $\mathbf{0.697}$ & $\mathbf{0.642}$ \\
+Ours+MVB, chunk-product$^\dagger$ & $14.1$ & $7.26$ & $4.09$ & $2.29$ & $1.29$ & $0.855$ & $0.793$ \\
+Shokri--Tsoutsos, retuned & $54.0$ & $28.2$ & $14.3$ & $8.12$ & $4.15$ & $2.41$ & $2.00$ \\
+Bernard et al., KS $(3,6)^\dagger$ & $68.2$ & $35.3$ & $18.2$ & $10.0$ & $5.77$ & $3.32$ & $2.93$ \\
+TFHE-rs, KS $(2,8)$ & $118$ & $60.8$ & $31.3$ & $16.9$ & $8.78$ & $5.15$ & $4.64$ \\
+BFV adaptation & $36.6$ & $18.9$ & $11.0$ & $7.44$ & $5.44$ & $4.54$ & $4.38$ \\
 \cmidrule(l){1-8}
-Shokri--Tsoutsos, paper & $42.6$ & $22.0$ & $11.2$ & $6.18$ & $3.25$ & $1.89$ & $1.56$ \\
-Bernard et al., paper$^\dagger$ & $64.9$ & $33.3$ & $17.3$ & $9.63$ & $5.41$ & $3.03$ & $2.74$ \\
-TFHE-rs, KS $(3,5)$ & $111$ & $57.0$ & $29.4$ & $16.1$ & $8.45$ & $4.76$ & $4.20$ \\
-Trifan et al. & $296$ & $153$ & $78.8$ & $45.6$ & $25.3$ & $15.5$ & $13.0$ \\
+Shokri--Tsoutsos, paper & $43.4$ & $22.3$ & $11.3$ & $6.27$ & $3.28$ & $1.91$ & $1.57$ \\
+Bernard et al., paper$^\dagger$ & $64.4$ & $33.3$ & $17.4$ & $9.60$ & $5.29$ & $3.10$ & $2.82$ \\
+TFHE-rs, KS $(3,5)$ & $111$ & $57.4$ & $29.6$ & $16.2$ & $8.37$ & $4.84$ & $4.27$ \\
+Trifan et al. & $291$ & $153$ & $78.7$ & $45.1$ & $25.1$ & $15.5$ & $13.0$ \\
 \midrule[0.8pt]
 \rowcolor{black!8}\multicolumn{8}{@{}l}{\textbf{$W=256$}} \\
 \midrule
-Ours, product-sum & $32.9$ & $16.7$ & $9.81$ & $6.45$ & $2.84$ & $1.66$ & $1.53$ \\
-Ours, chunk-product & $57.6$ & $29.4$ & $16.1$ & $9.90$ & $4.59$ & $2.65$ & $2.49$ \\
-Ours+MVB, product-sum$^\dagger$ & $\mathbf{28.8}$ & $\mathbf{14.6}$ & $\mathbf{8.61}$ & $\mathbf{5.86}$ & $\mathbf{2.55}$ & $\mathbf{1.44}$ & $\mathbf{1.37}$ \\
-Ours+MVB, chunk-product$^\dagger$ & $40.6$ & $20.7$ & $11.7$ & $7.54$ & $3.36$ & $1.99$ & $1.81$ \\
-Shokri--Tsoutsos, retuned & $209$ & $108$ & $55.0$ & $30.7$ & $15.7$ & $8.88$ & $7.24$ \\
-Bernard et al., KS $(3,6)^\dagger$ & $266$ & $136$ & $70.6$ & $39.7$ & $22.4$ & $12.2$ & $10.5$ \\
-TFHE-rs, KS $(2,8)$ & $474$ & $243$ & $124$ & $68.0$ & $34.9$ & $20.0$ & $17.8$ \\
-BFV adaptation & $85.3$ & $40.6$ & $23.0$ & $15.5$ & $11.2$ & $9.32$ & $9.10$ \\
+Ours, product-sum & $32.6$ & $16.7$ & $9.75$ & $6.43$ & $2.82$ & $1.67$ & $1.55$ \\
+Ours, chunk-product & $57.6$ & $29.4$ & $16.2$ & $9.93$ & $4.57$ & $2.69$ & $2.53$ \\
+Ours+MVB, product-sum$^\dagger$ & $\mathbf{28.7}$ & $\mathbf{14.6}$ & $\mathbf{8.65}$ & $\mathbf{5.81}$ & $\mathbf{2.49}$ & $\mathbf{1.47}$ & $\mathbf{1.37}$ \\
+Ours+MVB, chunk-product$^\dagger$ & $40.4$ & $20.7$ & $11.7$ & $7.53$ & $3.34$ & $1.98$ & $1.85$ \\
+Shokri--Tsoutsos, retuned & $212$ & $110$ & $55.6$ & $31.4$ & $15.8$ & $9.12$ & $7.48$ \\
+Bernard et al., KS $(3,6)^\dagger$ & $267$ & $136$ & $70.4$ & $39.7$ & $22.0$ & $12.5$ & $10.8$ \\
+TFHE-rs, KS $(2,8)$ & $474$ & $242$ & $124$ & $67.7$ & $34.2$ & $20.4$ & $18.1$ \\
+BFV adaptation & $84.4$ & $40.9$ & $23.2$ & $15.5$ & $11.2$ & $9.56$ & $9.36$ \\
 \cmidrule(l){1-8}
-Shokri--Tsoutsos, paper & $168$ & $85.9$ & $43.7$ & $24.1$ & $12.4$ & $7.11$ & $5.76$ \\
-Bernard et al., paper$^\dagger$ & $252$ & $129$ & $66.8$ & $37.9$ & $20.5$ & $11.3$ & $10.3$ \\
-TFHE-rs, KS $(3,5)$ & $449$ & $227$ & $117$ & $65.0$ & $33.2$ & $18.7$ & $16.7$ \\
-Trifan et al. & $1150$ & $601$ & $307$ & $175$ & $95.4$ & $58.3$ & $45.9$ \\
+Shokri--Tsoutsos, paper & $169$ & $87.4$ & $44.3$ & $24.5$ & $12.4$ & $7.29$ & $5.97$ \\
+Bernard et al., paper$^\dagger$ & $251$ & $129$ & $66.9$ & $37.9$ & $20.3$ & $11.6$ & $10.5$ \\
+TFHE-rs, KS $(3,5)$ & $445$ & $228$ & $117$ & $64.8$ & $32.8$ & $18.9$ & $16.9$ \\
+Trifan et al. & $1167$ & $608$ & $311$ & $178$ & $94.5$ & $57.2$ & $45.5$ \\
 \bottomrule
 \end{tabular}
 \end{table}

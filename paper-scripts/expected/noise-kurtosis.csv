@@ -5,10 +5,10 @@ wave 0,64,5800,0.172,0.064
 "final addition, refreshed",128,2100,-0.166,0.107
 "final addition, unrefreshed terms",128,4300,0.055,0.075
 "later wave, refreshed",128,2700,-0.091,0.094
-"later wave, unrefreshed terms",128,500,-0.054,0.219
-wave 0,128,8800,0.022,0.052
+"later wave, unrefreshed terms",128,500,-0.051,0.219
+wave 0,128,8800,0.020,0.052
 "final addition, refreshed",256,2070,0.099,0.108
 "final addition, unrefreshed terms",256,1770,0.023,0.116
 "later wave, refreshed",256,2370,-0.058,0.101
-"later wave, unrefreshed terms",256,2940,-0.052,0.090
-wave 0,256,7980,0.063,0.055
+"later wave, unrefreshed terms",256,2940,-0.051,0.090
+wave 0,256,7980,0.064,0.055

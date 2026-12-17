@@ -1,0 +1,7 @@
+method,width,threads,repetitions,mean_seconds,sample_sd_seconds,correct
+hybrid-grouped-rev-ld,128,1,10,12.6711470843,0.01943797039630267,True
+hybrid-grouped-rev-no-cache-ld,128,1,10,12.621759709100001,0.025408461607755763,True
+hybrid-cached-rev-ld,128,1,10,17.3210150934,0.02834394535145685,True
+hybrid-8x8-rev-ld,128,1,10,19.612851124400002,0.12834534904623077,True
+hybrid-8x8-rev-ld-sks,128,1,10,18.7327281464,0.0806699222185304,True
+hybrid-4x4-rev-ld,128,1,10,30.0632990806,0.0718867943867312,True

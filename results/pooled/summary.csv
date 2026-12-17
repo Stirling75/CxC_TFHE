@@ -1,0 +1,435 @@
+method,width,threads,repetitions,mean_seconds,sample_sd_seconds,output_contract,failure_status,whole_multiplier_approved,correct,whole_product_log2_estimate,failure_target_met,failure_basis,affinity_enforced,peak_rss_bytes
+bernard-mvb,16,1,10,1.1259254647,0.0041467996,lower-W clean radix-4,model-schedule,False,True,-130.1487942473478,True,conditional Gaussian screen over the public folding schedule,True,129216512
+bernard-mvb,16,2,10,0.5934940204,0.0020758014,lower-W clean radix-4,model-schedule,False,True,-130.1487942473478,True,conditional Gaussian screen over the public folding schedule,True,129368064
+bernard-mvb,16,4,10,0.4226100457,0.0027341876,lower-W clean radix-4,model-schedule,False,True,-130.1487942473478,True,conditional Gaussian screen over the public folding schedule,True,131248128
+bernard-mvb,16,8,10,0.2482538788,0.0009111160,lower-W clean radix-4,model-schedule,False,True,-130.1487942473478,True,conditional Gaussian screen over the public folding schedule,True,134230016
+bernard-mvb,16,16,10,0.1828362229,0.0053622426,lower-W clean radix-4,model-schedule,False,True,-130.1487942473478,True,conditional Gaussian screen over the public folding schedule,True,136953856
+bernard-mvb,16,32,10,0.1776732013,0.0048009459,lower-W clean radix-4,model-schedule,False,True,-130.1487942473478,True,conditional Gaussian screen over the public folding schedule,True,147181568
+bernard-mvb,16,64,10,0.1737630122,0.0104957235,lower-W clean radix-4,model-schedule,False,True,-130.1487942473478,True,conditional Gaussian screen over the public folding schedule,True,160722944
+bernard-mvb,32,1,10,4.6467586018,0.0064643130,lower-W clean radix-4,model-schedule,False,True,-128.0788981212573,True,conditional Gaussian screen over the public folding schedule,True,133591040
+bernard-mvb,32,2,10,2.4134377658,0.0070462783,lower-W clean radix-4,model-schedule,False,True,-128.0788981212573,True,conditional Gaussian screen over the public folding schedule,True,133730304
+bernard-mvb,32,4,10,1.3477557548,0.0040920289,lower-W clean radix-4,model-schedule,False,True,-128.0788981212573,True,conditional Gaussian screen over the public folding schedule,True,134328320
+bernard-mvb,32,8,10,0.7568180025,0.0009425247,lower-W clean radix-4,model-schedule,False,True,-128.0788981212573,True,conditional Gaussian screen over the public folding schedule,True,137437184
+bernard-mvb,32,16,10,0.4436680296,0.0292954093,lower-W clean radix-4,model-schedule,False,True,-128.0788981212573,True,conditional Gaussian screen over the public folding schedule,True,142958592
+bernard-mvb,32,32,10,0.3246502800,0.0180428468,lower-W clean radix-4,model-schedule,False,True,-128.0788981212573,True,conditional Gaussian screen over the public folding schedule,True,150294528
+bernard-mvb,32,64,10,0.3392691224,0.0141893792,lower-W clean radix-4,model-schedule,False,True,-128.0788981212573,True,conditional Gaussian screen over the public folding schedule,True,165892096
+bernard-mvb,64,1,10,16.9704023184,0.0109324958,lower-W clean radix-4,model-schedule,False,True,-126.06584506289109,False,conditional Gaussian screen over the public folding schedule,True,147927040
+bernard-mvb,64,2,10,8.8152339597,0.0239022682,lower-W clean radix-4,model-schedule,False,True,-126.06584506289109,False,conditional Gaussian screen over the public folding schedule,True,147759104
+bernard-mvb,64,4,10,4.6864023901,0.0168076545,lower-W clean radix-4,model-schedule,False,True,-126.06584506289109,False,conditional Gaussian screen over the public folding schedule,True,148594688
+bernard-mvb,64,8,10,2.6046126049,0.0032756821,lower-W clean radix-4,model-schedule,False,True,-126.06584506289109,False,conditional Gaussian screen over the public folding schedule,True,151715840
+bernard-mvb,64,16,10,1.4690867150,0.0261122708,lower-W clean radix-4,model-schedule,False,True,-126.06584506289109,False,conditional Gaussian screen over the public folding schedule,True,156246016
+bernard-mvb,64,32,10,0.8808850494,0.0375284022,lower-W clean radix-4,model-schedule,False,True,-126.06584506289109,False,conditional Gaussian screen over the public folding schedule,True,167477248
+bernard-mvb,64,64,10,0.8704842046,0.0244592680,lower-W clean radix-4,model-schedule,False,True,-126.06584506289109,False,conditional Gaussian screen over the public folding schedule,True,183222272
+bernard-mvb,128,1,20,64.4421581745,0.2513888434,lower-W clean radix-4,model-schedule,False,True,-124.06463758933731,False,conditional Gaussian screen over the public folding schedule,True,203264000
+bernard-mvb,128,2,10,33.3046369873,0.0263567721,lower-W clean radix-4,model-schedule,False,True,-124.06463758933731,False,conditional Gaussian screen over the public folding schedule,True,202067968
+bernard-mvb,128,4,10,17.3552292158,0.0267176187,lower-W clean radix-4,model-schedule,False,True,-124.06463758933731,False,conditional Gaussian screen over the public folding schedule,True,202620928
+bernard-mvb,128,8,10,9.6042257559,0.0066501845,lower-W clean radix-4,model-schedule,False,True,-124.06463758933731,False,conditional Gaussian screen over the public folding schedule,True,205303808
+bernard-mvb,128,16,10,5.2866566544,0.0329007506,lower-W clean radix-4,model-schedule,False,True,-124.06463758933731,False,conditional Gaussian screen over the public folding schedule,True,209346560
+bernard-mvb,128,32,10,3.1019844634,0.0515905841,lower-W clean radix-4,model-schedule,False,True,-124.06463758933731,False,conditional Gaussian screen over the public folding schedule,True,216784896
+bernard-mvb,128,64,10,2.8207416391,0.0393028914,lower-W clean radix-4,model-schedule,False,True,-124.06463758933731,False,conditional Gaussian screen over the public folding schedule,True,233787392
+bernard-mvb,256,1,10,251.3214354086,1.1431838072,lower-W clean radix-4,model-schedule,False,True,-122.06523892610743,False,conditional Gaussian screen over the public folding schedule,True,420622336
+bernard-mvb,256,2,10,129.0999964832,0.0550794090,lower-W clean radix-4,model-schedule,False,True,-122.06523892610743,False,conditional Gaussian screen over the public folding schedule,True,416292864
+bernard-mvb,256,4,10,66.9458170657,0.1346710953,lower-W clean radix-4,model-schedule,False,True,-122.06523892610743,False,conditional Gaussian screen over the public folding schedule,True,415809536
+bernard-mvb,256,8,10,37.9086521766,0.0638820439,lower-W clean radix-4,model-schedule,False,True,-122.06523892610743,False,conditional Gaussian screen over the public folding schedule,True,418209792
+bernard-mvb,256,16,10,20.3263082967,0.2684841037,lower-W clean radix-4,model-schedule,False,True,-122.06523892610743,False,conditional Gaussian screen over the public folding schedule,True,422801408
+bernard-mvb,256,32,10,11.6024214201,0.1215774548,lower-W clean radix-4,model-schedule,False,True,-122.06523892610743,False,conditional Gaussian screen over the public folding schedule,True,431054848
+bernard-mvb,256,64,10,10.4919916930,0.2233598592,lower-W clean radix-4,model-schedule,False,True,-122.06523892610743,False,conditional Gaussian screen over the public folding schedule,True,446263296
+bernard-mvb-ks36,16,1,10,1.1927547150,0.0020360737,lower-W clean radix-4,model-schedule,False,True,-137.24357731288165,True,conditional Gaussian screen over the public folding schedule,True,160145408
+bernard-mvb-ks36,16,2,10,0.6290592688,0.0016149033,lower-W clean radix-4,model-schedule,False,True,-137.24357731288165,True,conditional Gaussian screen over the public folding schedule,True,160522240
+bernard-mvb-ks36,16,4,10,0.4460751204,0.0020659548,lower-W clean radix-4,model-schedule,False,True,-137.24357731288165,True,conditional Gaussian screen over the public folding schedule,True,160911360
+bernard-mvb-ks36,16,8,10,0.2591742245,0.0005724158,lower-W clean radix-4,model-schedule,False,True,-137.24357731288165,True,conditional Gaussian screen over the public folding schedule,True,163987456
+bernard-mvb-ks36,16,16,10,0.1929180953,0.0043914295,lower-W clean radix-4,model-schedule,False,True,-137.24357731288165,True,conditional Gaussian screen over the public folding schedule,True,168030208
+bernard-mvb-ks36,16,32,10,0.1856699548,0.0064095343,lower-W clean radix-4,model-schedule,False,True,-137.24357731288165,True,conditional Gaussian screen over the public folding schedule,True,177721344
+bernard-mvb-ks36,16,64,10,0.1838155854,0.0156363082,lower-W clean radix-4,model-schedule,False,True,-137.24357731288165,True,conditional Gaussian screen over the public folding schedule,True,191414272
+bernard-mvb-ks36,32,1,10,4.8926634324,0.0051365111,lower-W clean radix-4,model-schedule,False,True,-135.1664019476285,True,conditional Gaussian screen over the public folding schedule,True,163975168
+bernard-mvb-ks36,32,2,10,2.5518624005,0.0042724790,lower-W clean radix-4,model-schedule,False,True,-135.1664019476285,True,conditional Gaussian screen over the public folding schedule,True,164179968
+bernard-mvb-ks36,32,4,10,1.4195612000,0.0044801417,lower-W clean radix-4,model-schedule,False,True,-135.1664019476285,True,conditional Gaussian screen over the public folding schedule,True,165044224
+bernard-mvb-ks36,32,8,10,0.7920273344,0.0017849315,lower-W clean radix-4,model-schedule,False,True,-135.1664019476285,True,conditional Gaussian screen over the public folding schedule,True,168165376
+bernard-mvb-ks36,32,16,10,0.4707391145,0.0136807893,lower-W clean radix-4,model-schedule,False,True,-135.1664019476285,True,conditional Gaussian screen over the public folding schedule,True,173899776
+bernard-mvb-ks36,32,32,10,0.3612747939,0.0265331758,lower-W clean radix-4,model-schedule,False,True,-135.1664019476285,True,conditional Gaussian screen over the public folding schedule,True,181268480
+bernard-mvb-ks36,32,64,10,0.3600174065,0.0086329660,lower-W clean radix-4,model-schedule,False,True,-135.1664019476285,True,conditional Gaussian screen over the public folding schedule,True,199057408
+bernard-mvb-ks36,64,1,10,17.9747087340,0.0307164978,lower-W clean radix-4,model-schedule,False,True,-133.15290222667156,True,conditional Gaussian screen over the public folding schedule,True,178434048
+bernard-mvb-ks36,64,2,10,9.3085672807,0.0119231936,lower-W clean radix-4,model-schedule,False,True,-133.15290222667156,True,conditional Gaussian screen over the public folding schedule,True,178290688
+bernard-mvb-ks36,64,4,10,4.9377070475,0.0064332977,lower-W clean radix-4,model-schedule,False,True,-133.15290222667156,True,conditional Gaussian screen over the public folding schedule,True,179556352
+bernard-mvb-ks36,64,8,10,2.7327783101,0.0034423319,lower-W clean radix-4,model-schedule,False,True,-133.15290222667156,True,conditional Gaussian screen over the public folding schedule,True,181714944
+bernard-mvb-ks36,64,16,10,1.5860229203,0.0731577322,lower-W clean radix-4,model-schedule,False,True,-133.15290222667156,True,conditional Gaussian screen over the public folding schedule,True,186490880
+bernard-mvb-ks36,64,32,10,0.9247965953,0.0425133754,lower-W clean radix-4,model-schedule,False,True,-133.15290222667156,True,conditional Gaussian screen over the public folding schedule,True,196259840
+bernard-mvb-ks36,64,64,10,0.9131628332,0.0226265905,lower-W clean radix-4,model-schedule,False,True,-133.15290222667156,True,conditional Gaussian screen over the public folding schedule,True,213798912
+bernard-mvb-ks36,128,1,10,68.2434558079,0.0845794062,lower-W clean radix-4,model-schedule,False,True,-131.15248375508872,True,conditional Gaussian screen over the public folding schedule,True,233779200
+bernard-mvb-ks36,128,2,10,35.2593572873,0.0454976423,lower-W clean radix-4,model-schedule,False,True,-131.15248375508872,True,conditional Gaussian screen over the public folding schedule,True,232435712
+bernard-mvb-ks36,128,4,10,18.2373450802,0.0336644303,lower-W clean radix-4,model-schedule,False,True,-131.15248375508872,True,conditional Gaussian screen over the public folding schedule,True,233140224
+bernard-mvb-ks36,128,8,10,10.0469285291,0.0047733263,lower-W clean radix-4,model-schedule,False,True,-131.15248375508872,True,conditional Gaussian screen over the public folding schedule,True,235495424
+bernard-mvb-ks36,128,16,10,5.7650735334,0.1400019081,lower-W clean radix-4,model-schedule,False,True,-131.15248375508872,True,conditional Gaussian screen over the public folding schedule,True,240361472
+bernard-mvb-ks36,128,32,10,3.3241218491,0.0999668896,lower-W clean radix-4,model-schedule,False,True,-131.15248375508872,True,conditional Gaussian screen over the public folding schedule,True,247771136
+bernard-mvb-ks36,128,64,10,2.9310807191,0.0335020955,lower-W clean radix-4,model-schedule,False,True,-131.15248375508872,True,conditional Gaussian screen over the public folding schedule,True,265379840
+bernard-mvb-ks36,256,1,10,267.1000873756,3.8306524012,lower-W clean radix-4,model-schedule,False,True,-129.15378600515984,True,conditional Gaussian screen over the public folding schedule,True,451043328
+bernard-mvb-ks36,256,2,10,136.4752935186,0.1524802936,lower-W clean radix-4,model-schedule,False,True,-129.15378600515984,True,conditional Gaussian screen over the public folding schedule,True,447684608
+bernard-mvb-ks36,256,4,10,70.3666784641,0.0958763724,lower-W clean radix-4,model-schedule,False,True,-129.15378600515984,True,conditional Gaussian screen over the public folding schedule,True,446574592
+bernard-mvb-ks36,256,8,10,39.6909111747,0.0652125270,lower-W clean radix-4,model-schedule,False,True,-129.15378600515984,True,conditional Gaussian screen over the public folding schedule,True,448512000
+bernard-mvb-ks36,256,16,10,21.9890038978,0.2015177542,lower-W clean radix-4,model-schedule,False,True,-129.15378600515984,True,conditional Gaussian screen over the public folding schedule,True,452628480
+bernard-mvb-ks36,256,32,10,12.5091941243,0.2363279269,lower-W clean radix-4,model-schedule,False,True,-129.15378600515984,True,conditional Gaussian screen over the public folding schedule,True,461205504
+bernard-mvb-ks36,256,64,10,10.7956318474,0.0735635783,lower-W clean radix-4,model-schedule,False,True,-129.15378600515984,True,conditional Gaussian screen over the public folding schedule,True,477761536
+clot-bfv,16,1,10,3.2593988596,0.0022139677,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-262.57316131653073,True,conditional Gaussian screen,True,1772449792
+clot-bfv,16,2,10,1.7419232590,0.0090495345,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-262.57316131653073,True,conditional Gaussian screen,True,1772974080
+clot-bfv,16,4,10,1.0245240267,0.0112889073,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-262.57316131653073,True,conditional Gaussian screen,True,1772453888
+clot-bfv,16,8,10,0.6808306696,0.0021080976,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-262.57316131653073,True,conditional Gaussian screen,True,1771958272
+clot-bfv,16,16,10,0.6044065314,0.0023852837,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-262.57316131653073,True,conditional Gaussian screen,True,1772109824
+clot-bfv,16,32,10,0.6622449128,0.0133357391,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-262.57316131653073,True,conditional Gaussian screen,True,1771819008
+clot-bfv,16,64,10,0.6576148040,0.0162893739,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-262.57316131653073,True,conditional Gaussian screen,True,1772920832
+clot-bfv,32,1,10,7.3606623401,0.0101648071,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-261.1317452058962,True,conditional Gaussian screen,True,1773494272
+clot-bfv,32,2,10,3.8538161004,0.0258200972,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-261.1317452058962,True,conditional Gaussian screen,True,1774538752
+clot-bfv,32,4,10,2.2926654821,0.0188705279,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-261.1317452058962,True,conditional Gaussian screen,True,1775087616
+clot-bfv,32,8,10,1.5749217787,0.0103055093,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-261.1317452058962,True,conditional Gaussian screen,True,1774575616
+clot-bfv,32,16,10,1.1621424452,0.0219544501,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-261.1317452058962,True,conditional Gaussian screen,True,1774116864
+clot-bfv,32,32,10,1.1338025397,0.0111106518,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-261.1317452058962,True,conditional Gaussian screen,True,1774243840
+clot-bfv,32,64,10,1.1925693581,0.0303652717,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-261.1317452058962,True,conditional Gaussian screen,True,1777889280
+clot-bfv,64,1,10,16.6855225031,0.0162594004,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-259.7259290269288,True,conditional Gaussian screen,True,1776119808
+clot-bfv,64,2,10,8.6857092837,0.0868687208,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-259.7259290269288,True,conditional Gaussian screen,True,1779253248
+clot-bfv,64,4,10,5.0702771196,0.0279003477,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-259.7259290269288,True,conditional Gaussian screen,True,1779269632
+clot-bfv,64,8,10,3.4945430511,0.0332848739,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-259.7259290269288,True,conditional Gaussian screen,True,1779302400
+clot-bfv,64,16,10,2.5415008583,0.0268707577,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-259.7259290269288,True,conditional Gaussian screen,True,1781460992
+clot-bfv,64,32,10,2.1117793594,0.0258333130,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-259.7259290269288,True,conditional Gaussian screen,True,1777393664
+clot-bfv,64,64,10,2.2028221354,0.0333769104,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-259.7259290269288,True,conditional Gaussian screen,True,1779220480
+clot-bfv,128,1,10,36.5691421597,0.0355035887,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-229.40647713124147,True,conditional Gaussian screen,True,1781911552
+clot-bfv,128,2,10,18.8752522757,0.0358220727,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-229.40647713124147,True,conditional Gaussian screen,True,1789763584
+clot-bfv,128,4,10,10.9828271263,0.0421875854,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-229.40647713124147,True,conditional Gaussian screen,True,1789792256
+clot-bfv,128,8,10,7.4362077427,0.0422952089,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-229.40647713124147,True,conditional Gaussian screen,True,1791369216
+clot-bfv,128,16,10,5.4371499070,0.0451256800,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-229.40647713124147,True,conditional Gaussian screen,True,1789853696
+clot-bfv,128,32,10,4.5435550463,0.0581048540,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-229.40647713124147,True,conditional Gaussian screen,True,1794646016
+clot-bfv,128,64,10,4.3809005282,0.0470506615,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-229.40647713124147,True,conditional Gaussian screen,True,1783410688
+clot-bfv,256,1,10,84.3539853007,4.8532521350,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-2.4277125421925447,False,Gaussian screen refuted by encrypted measurement; calibrated correlated-quotient estimate -52.0..-41.6; other events -2.4,True,1793945600
+clot-bfv,256,2,10,40.9372300448,0.1143642463,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-2.4277125421925447,False,Gaussian screen refuted by encrypted measurement; calibrated correlated-quotient estimate -52.0..-41.6; other events -2.4,True,1812119552
+clot-bfv,256,4,10,23.1931423614,0.1103125225,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-2.4277125421925447,False,Gaussian screen refuted by encrypted measurement; calibrated correlated-quotient estimate -52.0..-41.6; other events -2.4,True,1812312064
+clot-bfv,256,8,10,15.5354729262,0.0365667219,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-2.4277125421925447,False,Gaussian screen refuted by encrypted measurement; calibrated correlated-quotient estimate -52.0..-41.6; other events -2.4,True,1812328448
+clot-bfv,256,16,10,11.2369334070,0.0490085244,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-2.4277125421925447,False,Gaussian screen refuted by encrypted measurement; calibrated correlated-quotient estimate -52.0..-41.6; other events -2.4,True,1813438464
+clot-bfv,256,32,10,9.5622853723,0.1006365052,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-2.4277125421925447,False,Gaussian screen refuted by encrypted measurement; calibrated correlated-quotient estimate -52.0..-41.6; other events -2.4,True,1809170432
+clot-bfv,256,64,10,9.3588363074,0.1628560906,lower-W clean radix-4,conditional-gaussian-layout-aware,False,True,-2.4277125421925447,False,Gaussian screen refuted by encrypted measurement; calibrated correlated-quotient estimate -52.0..-41.6; other events -2.4,True,1819582464
+hybrid-cached-rev-ld,16,1,10,1.0993663949,0.0121194293,lower-W clean radix-4,conditional-gaussian,False,True,-137.50171347296433,True,conditional Gaussian screen,True,515928064
+hybrid-cached-rev-ld,16,2,10,0.5691734921,0.0027529667,lower-W clean radix-4,conditional-gaussian,False,True,-137.50171347296433,True,conditional Gaussian screen,True,515399680
+hybrid-cached-rev-ld,16,4,10,0.3323257748,0.0018034853,lower-W clean radix-4,conditional-gaussian,False,True,-137.50171347296433,True,conditional Gaussian screen,True,515923968
+hybrid-cached-rev-ld,16,8,10,0.1988175146,0.0005046060,lower-W clean radix-4,conditional-gaussian,False,True,-137.50171347296433,True,conditional Gaussian screen,True,515923968
+hybrid-cached-rev-ld,16,16,10,0.1642087833,0.0154221448,lower-W clean radix-4,conditional-gaussian,False,True,-137.50171347296433,True,conditional Gaussian screen,True,515923968
+hybrid-cached-rev-ld,16,32,10,0.1651049959,0.0044824990,lower-W clean radix-4,conditional-gaussian,False,True,-137.50171347296433,True,conditional Gaussian screen,True,539287552
+hybrid-cached-rev-ld,16,64,10,0.1852762551,0.0110481953,lower-W clean radix-4,conditional-gaussian,False,True,-137.50171347296433,True,conditional Gaussian screen,True,549978112
+hybrid-cached-rev-ld,32,1,10,2.4815354044,0.0092591671,lower-W clean radix-4,conditional-gaussian,False,True,-133.01173717451275,True,conditional Gaussian screen,True,515416064
+hybrid-cached-rev-ld,32,2,10,1.2839990466,0.0051431880,lower-W clean radix-4,conditional-gaussian,False,True,-133.01173717451275,True,conditional Gaussian screen,True,515416064
+hybrid-cached-rev-ld,32,4,10,0.7479917980,0.0059128285,lower-W clean radix-4,conditional-gaussian,False,True,-133.01173717451275,True,conditional Gaussian screen,True,515940352
+hybrid-cached-rev-ld,32,8,10,0.4492858874,0.0013852616,lower-W clean radix-4,conditional-gaussian,False,True,-133.01173717451275,True,conditional Gaussian screen,True,515416064
+hybrid-cached-rev-ld,32,16,10,0.2798847932,0.0174494135,lower-W clean radix-4,conditional-gaussian,False,True,-133.01173717451275,True,conditional Gaussian screen,True,551129088
+hybrid-cached-rev-ld,32,32,10,0.2276604694,0.0099401738,lower-W clean radix-4,conditional-gaussian,False,True,-133.01173717451275,True,conditional Gaussian screen,True,594886656
+hybrid-cached-rev-ld,32,64,10,0.2750053207,0.0188648486,lower-W clean radix-4,conditional-gaussian,False,True,-133.01173717451275,True,conditional Gaussian screen,True,649297920
+hybrid-cached-rev-ld,64,1,10,6.1881476963,0.0150264580,lower-W clean radix-4,conditional-gaussian,False,True,-132.7903934210874,True,conditional Gaussian screen,True,515989504
+hybrid-cached-rev-ld,64,2,10,3.2233848678,0.0056258084,lower-W clean radix-4,conditional-gaussian,False,True,-132.7903934210874,True,conditional Gaussian screen,True,515465216
+hybrid-cached-rev-ld,64,4,10,1.8192205131,0.0127045607,lower-W clean radix-4,conditional-gaussian,False,True,-132.7903934210874,True,conditional Gaussian screen,True,515989504
+hybrid-cached-rev-ld,64,8,10,1.0135015646,0.0021419288,lower-W clean radix-4,conditional-gaussian,False,True,-132.7903934210874,True,conditional Gaussian screen,True,551047168
+hybrid-cached-rev-ld,64,16,10,0.6229351469,0.0271971312,lower-W clean radix-4,conditional-gaussian,False,True,-132.7903934210874,True,conditional Gaussian screen,True,585396224
+hybrid-cached-rev-ld,64,32,10,0.4066977139,0.0231588824,lower-W clean radix-4,conditional-gaussian,False,True,-132.7903934210874,True,conditional Gaussian screen,True,657072128
+hybrid-cached-rev-ld,64,64,10,0.4143271485,0.0139380559,lower-W clean radix-4,conditional-gaussian,False,True,-132.7903934210874,True,conditional Gaussian screen,True,755519488
+hybrid-cached-rev-ld,128,1,10,17.4925957871,0.0500358089,lower-W clean radix-4,conditional-gaussian,False,True,-132.37442130070855,True,conditional Gaussian screen,True,529305600
+hybrid-cached-rev-ld,128,2,10,9.0123729961,0.0236715205,lower-W clean radix-4,conditional-gaussian,False,True,-132.37442130070855,True,conditional Gaussian screen,True,530714624
+hybrid-cached-rev-ld,128,4,10,4.9778226252,0.0146188075,lower-W clean radix-4,conditional-gaussian,False,True,-132.37442130070855,True,conditional Gaussian screen,True,548827136
+hybrid-cached-rev-ld,128,8,10,2.7724628542,0.0074504598,lower-W clean radix-4,conditional-gaussian,False,True,-132.37442130070855,True,conditional Gaussian screen,True,588013568
+hybrid-cached-rev-ld,128,16,10,1.5372946948,0.0166309170,lower-W clean radix-4,conditional-gaussian,False,True,-132.37442130070855,True,conditional Gaussian screen,True,662142976
+hybrid-cached-rev-ld,128,32,10,1.0168952443,0.0247385294,lower-W clean radix-4,conditional-gaussian,False,True,-132.37442130070855,True,conditional Gaussian screen,True,731365376
+hybrid-cached-rev-ld,128,64,10,0.9367468939,0.0207999232,lower-W clean radix-4,conditional-gaussian,False,True,-132.37442130070855,True,conditional Gaussian screen,True,867737600
+hybrid-cached-rev-ld,256,1,10,57.5544244053,0.4373367249,lower-W clean radix-4,conditional-gaussian,False,True,-132.31635774751211,True,conditional Gaussian screen,True,722436096
+hybrid-cached-rev-ld,256,2,10,29.4263605360,0.1537101448,lower-W clean radix-4,conditional-gaussian,False,True,-132.31635774751211,True,conditional Gaussian screen,True,655388672
+hybrid-cached-rev-ld,256,4,10,16.1869647383,0.0809548366,lower-W clean radix-4,conditional-gaussian,False,True,-132.31635774751211,True,conditional Gaussian screen,True,653197312
+hybrid-cached-rev-ld,256,8,10,9.9304044527,0.0580365209,lower-W clean radix-4,conditional-gaussian,False,True,-132.31635774751211,True,conditional Gaussian screen,True,658587648
+hybrid-cached-rev-ld,256,16,10,4.5726677306,0.0164211002,lower-W clean radix-4,conditional-gaussian,False,True,-132.31635774751211,True,conditional Gaussian screen,True,733335552
+hybrid-cached-rev-ld,256,32,10,2.6915134304,0.0192677879,lower-W clean radix-4,conditional-gaussian,False,True,-132.31635774751211,True,conditional Gaussian screen,True,881688576
+hybrid-cached-rev-ld,256,64,10,2.5321773772,0.0627754817,lower-W clean radix-4,conditional-gaussian,False,True,-132.31635774751211,True,conditional Gaussian screen,True,1039511552
+hybrid-cached-rev-mvb,16,1,10,1.0959621321,0.0042978201,lower-W clean radix-4,conditional-gaussian,False,True,-140.5178556586089,True,conditional Gaussian screen,True,515399680
+hybrid-cached-rev-mvb,16,2,10,0.5682269211,0.0024525980,lower-W clean radix-4,conditional-gaussian,False,True,-140.5178556586089,True,conditional Gaussian screen,True,515923968
+hybrid-cached-rev-mvb,16,4,10,0.3329310092,0.0029118576,lower-W clean radix-4,conditional-gaussian,False,True,-140.5178556586089,True,conditional Gaussian screen,True,515399680
+hybrid-cached-rev-mvb,16,8,10,0.1986300273,0.0008845350,lower-W clean radix-4,conditional-gaussian,False,True,-140.5178556586089,True,conditional Gaussian screen,True,515923968
+hybrid-cached-rev-mvb,16,16,10,0.1671513906,0.0148110049,lower-W clean radix-4,conditional-gaussian,False,True,-140.5178556586089,True,conditional Gaussian screen,True,515399680
+hybrid-cached-rev-mvb,16,32,10,0.1629878966,0.0052115806,lower-W clean radix-4,conditional-gaussian,False,True,-140.5178556586089,True,conditional Gaussian screen,True,531800064
+hybrid-cached-rev-mvb,16,64,10,0.1788516134,0.0150345914,lower-W clean radix-4,conditional-gaussian,False,True,-140.5178556586089,True,conditional Gaussian screen,True,541896704
+hybrid-cached-rev-mvb,32,1,10,2.3325261368,0.0081059779,lower-W clean radix-4,conditional-gaussian,False,True,-133.97854627568128,True,conditional Gaussian screen,True,515416064
+hybrid-cached-rev-mvb,32,2,10,1.2031412558,0.0013900387,lower-W clean radix-4,conditional-gaussian,False,True,-133.97854627568128,True,conditional Gaussian screen,True,515940352
+hybrid-cached-rev-mvb,32,4,10,0.7014639234,0.0033723928,lower-W clean radix-4,conditional-gaussian,False,True,-133.97854627568128,True,conditional Gaussian screen,True,515416064
+hybrid-cached-rev-mvb,32,8,10,0.4199780800,0.0008011938,lower-W clean radix-4,conditional-gaussian,False,True,-133.97854627568128,True,conditional Gaussian screen,True,515416064
+hybrid-cached-rev-mvb,32,16,10,0.2600508700,0.0125871445,lower-W clean radix-4,conditional-gaussian,False,True,-133.97854627568128,True,conditional Gaussian screen,True,548937728
+hybrid-cached-rev-mvb,32,32,10,0.2183631844,0.0140009900,lower-W clean radix-4,conditional-gaussian,False,True,-133.97854627568128,True,conditional Gaussian screen,True,596131840
+hybrid-cached-rev-mvb,32,64,10,0.2502975982,0.0135217277,lower-W clean radix-4,conditional-gaussian,False,True,-133.97854627568128,True,conditional Gaussian screen,True,646823936
+hybrid-cached-rev-mvb,64,1,10,5.5477792437,0.0403862074,lower-W clean radix-4,conditional-gaussian,False,True,-133.7905752617764,True,conditional Gaussian screen,True,515997696
+hybrid-cached-rev-mvb,64,2,10,2.8364217088,0.0080071799,lower-W clean radix-4,conditional-gaussian,False,True,-133.7905752617764,True,conditional Gaussian screen,True,515997696
+hybrid-cached-rev-mvb,64,4,10,1.6173949862,0.0067307057,lower-W clean radix-4,conditional-gaussian,False,True,-133.7905752617764,True,conditional Gaussian screen,True,515997696
+hybrid-cached-rev-mvb,64,8,10,0.9215051174,0.0074128695,lower-W clean radix-4,conditional-gaussian,False,True,-133.7905752617764,True,conditional Gaussian screen,True,552624128
+hybrid-cached-rev-mvb,64,16,10,0.5435890766,0.0077325654,lower-W clean radix-4,conditional-gaussian,False,True,-133.7905752617764,True,conditional Gaussian screen,True,585895936
+hybrid-cached-rev-mvb,64,32,10,0.3467960118,0.0070489203,lower-W clean radix-4,conditional-gaussian,False,True,-133.7905752617764,True,conditional Gaussian screen,True,648581120
+hybrid-cached-rev-mvb,64,64,10,0.3808812424,0.0110656596,lower-W clean radix-4,conditional-gaussian,False,True,-133.7905752617764,True,conditional Gaussian screen,True,765652992
+hybrid-cached-rev-mvb,128,1,10,14.1055509023,0.0460327965,lower-W clean radix-4,conditional-gaussian,False,True,-133.56770778143007,True,conditional Gaussian screen,True,529367040
+hybrid-cached-rev-mvb,128,2,10,7.2642284159,0.0067009778,lower-W clean radix-4,conditional-gaussian,False,True,-133.56770778143007,True,conditional Gaussian screen,True,530522112
+hybrid-cached-rev-mvb,128,4,10,4.0893229518,0.0141240215,lower-W clean radix-4,conditional-gaussian,False,True,-133.56770778143007,True,conditional Gaussian screen,True,549691392
+hybrid-cached-rev-mvb,128,8,10,2.2884711288,0.0197701356,lower-W clean radix-4,conditional-gaussian,False,True,-133.56770778143007,True,conditional Gaussian screen,True,588017664
+hybrid-cached-rev-mvb,128,16,10,1.2891876710,0.0124300237,lower-W clean radix-4,conditional-gaussian,False,True,-133.56770778143007,True,conditional Gaussian screen,True,662638592
+hybrid-cached-rev-mvb,128,32,10,0.8554034813,0.0252877865,lower-W clean radix-4,conditional-gaussian,False,True,-133.56770778143007,True,conditional Gaussian screen,True,721694720
+hybrid-cached-rev-mvb,128,64,10,0.7933785142,0.0205537592,lower-W clean radix-4,conditional-gaussian,False,True,-133.56770778143007,True,conditional Gaussian screen,True,854319104
+hybrid-cached-rev-mvb,256,1,10,40.3857646441,0.2260236962,lower-W clean radix-4,conditional-gaussian,False,True,-133.09066809691328,True,conditional Gaussian screen,True,722497536
+hybrid-cached-rev-mvb,256,2,10,20.7007141969,0.0490972592,lower-W clean radix-4,conditional-gaussian,False,True,-133.09066809691328,True,conditional Gaussian screen,True,655478784
+hybrid-cached-rev-mvb,256,4,10,11.7329601201,0.0238327329,lower-W clean radix-4,conditional-gaussian,False,True,-133.09066809691328,True,conditional Gaussian screen,True,653320192
+hybrid-cached-rev-mvb,256,8,10,7.5284666725,0.0813155278,lower-W clean radix-4,conditional-gaussian,False,True,-133.09066809691328,True,conditional Gaussian screen,True,657506304
+hybrid-cached-rev-mvb,256,16,10,3.3424206417,0.0180824956,lower-W clean radix-4,conditional-gaussian,False,True,-133.09066809691328,True,conditional Gaussian screen,True,733757440
+hybrid-cached-rev-mvb,256,32,10,1.9750040011,0.0244536142,lower-W clean radix-4,conditional-gaussian,False,True,-133.09066809691328,True,conditional Gaussian screen,True,883666944
+hybrid-cached-rev-mvb,256,64,10,1.8514469874,0.0273752540,lower-W clean radix-4,conditional-gaussian,False,True,-133.09066809691328,True,conditional Gaussian screen,True,1041108992
+hybrid-grouped-rev-ld,16,1,10,1.2249236913,0.0094767446,lower-W clean radix-4,conditional-gaussian,False,True,-144.0923452746132,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-ld,16,2,10,0.6391432361,0.0019492011,lower-W clean radix-4,conditional-gaussian,False,True,-144.0923452746132,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-ld,16,4,10,0.3691774269,0.0020569723,lower-W clean radix-4,conditional-gaussian,False,True,-144.0923452746132,True,conditional Gaussian screen,True,628641792
+hybrid-grouped-rev-ld,16,8,10,0.2028441536,0.0004332654,lower-W clean radix-4,conditional-gaussian,False,True,-144.0923452746132,True,conditional Gaussian screen,True,628645888
+hybrid-grouped-rev-ld,16,16,10,0.1520876041,0.0101659631,lower-W clean radix-4,conditional-gaussian,False,True,-144.0923452746132,True,conditional Gaussian screen,True,629166080
+hybrid-grouped-rev-ld,16,32,10,0.1593230445,0.0073726871,lower-W clean radix-4,conditional-gaussian,False,True,-144.0923452746132,True,conditional Gaussian screen,True,628854784
+hybrid-grouped-rev-ld,16,64,10,0.1843220706,0.0149769033,lower-W clean radix-4,conditional-gaussian,False,True,-144.0923452746132,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-ld,32,1,10,2.5273671271,0.0234953330,lower-W clean radix-4,conditional-gaussian,False,True,-139.85777430156926,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-ld,32,2,10,1.3049831159,0.0031204969,lower-W clean radix-4,conditional-gaussian,False,True,-139.85777430156926,True,conditional Gaussian screen,True,629178368
+hybrid-grouped-rev-ld,32,4,10,0.7641117578,0.0046830087,lower-W clean radix-4,conditional-gaussian,False,True,-139.85777430156926,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-ld,32,8,10,0.4322366779,0.0053040082,lower-W clean radix-4,conditional-gaussian,False,True,-139.85777430156926,True,conditional Gaussian screen,True,629174272
+hybrid-grouped-rev-ld,32,16,10,0.2487029152,0.0151069796,lower-W clean radix-4,conditional-gaussian,False,True,-139.85777430156926,True,conditional Gaussian screen,True,629174272
+hybrid-grouped-rev-ld,32,32,10,0.1974603975,0.0149559596,lower-W clean radix-4,conditional-gaussian,False,True,-139.85777430156926,True,conditional Gaussian screen,True,630620160
+hybrid-grouped-rev-ld,32,64,10,0.2409580410,0.0108501521,lower-W clean radix-4,conditional-gaussian,False,True,-139.85777430156926,True,conditional Gaussian screen,True,678608896
+hybrid-grouped-rev-ld,64,1,10,5.1979620318,0.0209899383,lower-W clean radix-4,conditional-gaussian,False,True,-133.1283455951955,True,conditional Gaussian screen,True,629182464
+hybrid-grouped-rev-ld,64,2,10,2.6797389493,0.0079260187,lower-W clean radix-4,conditional-gaussian,False,True,-133.1283455951955,True,conditional Gaussian screen,True,629186560
+hybrid-grouped-rev-ld,64,4,10,1.5503644029,0.0069714247,lower-W clean radix-4,conditional-gaussian,False,True,-133.1283455951955,True,conditional Gaussian screen,True,629186560
+hybrid-grouped-rev-ld,64,8,10,0.8669969559,0.0027421060,lower-W clean radix-4,conditional-gaussian,False,True,-133.1283455951955,True,conditional Gaussian screen,True,629186560
+hybrid-grouped-rev-ld,64,16,10,0.4917941311,0.0149361291,lower-W clean radix-4,conditional-gaussian,False,True,-133.1283455951955,True,conditional Gaussian screen,True,629186560
+hybrid-grouped-rev-ld,64,32,10,0.3066378927,0.0148930679,lower-W clean radix-4,conditional-gaussian,False,True,-133.1283455951955,True,conditional Gaussian screen,True,667791360
+hybrid-grouped-rev-ld,64,64,10,0.3415380345,0.0152873231,lower-W clean radix-4,conditional-gaussian,False,True,-133.1283455951955,True,conditional Gaussian screen,True,761925632
+hybrid-grouped-rev-ld,128,1,10,12.8845538325,0.0518876061,lower-W clean radix-4,conditional-gaussian,False,True,-132.45827554056237,True,conditional Gaussian screen,True,629260288
+hybrid-grouped-rev-ld,128,2,10,6.6380684409,0.0079179227,lower-W clean radix-4,conditional-gaussian,False,True,-132.45827554056237,True,conditional Gaussian screen,True,628736000
+hybrid-grouped-rev-ld,128,4,10,3.7514978542,0.0269890364,lower-W clean radix-4,conditional-gaussian,False,True,-132.45827554056237,True,conditional Gaussian screen,True,629256192
+hybrid-grouped-rev-ld,128,8,10,2.0933641643,0.0072058536,lower-W clean radix-4,conditional-gaussian,False,True,-132.45827554056237,True,conditional Gaussian screen,True,629256192
+hybrid-grouped-rev-ld,128,16,10,1.1719423906,0.0129960676,lower-W clean radix-4,conditional-gaussian,False,True,-132.45827554056237,True,conditional Gaussian screen,True,633495552
+hybrid-grouped-rev-ld,128,32,10,0.7348503838,0.0340195022,lower-W clean radix-4,conditional-gaussian,False,True,-132.45827554056237,True,conditional Gaussian screen,True,703340544
+hybrid-grouped-rev-ld,128,64,10,0.6988388848,0.0200905233,lower-W clean radix-4,conditional-gaussian,False,True,-132.45827554056237,True,conditional Gaussian screen,True,818012160
+hybrid-grouped-rev-ld,256,1,10,32.6023430505,0.1355315510,lower-W clean radix-4,conditional-gaussian,False,True,-130.13142729643909,True,conditional Gaussian screen,True,729096192
+hybrid-grouped-rev-ld,256,2,10,16.6960785237,0.0362631926,lower-W clean radix-4,conditional-gaussian,False,True,-130.13142729643909,True,conditional Gaussian screen,True,658350080
+hybrid-grouped-rev-ld,256,4,10,9.7512153897,0.0457171048,lower-W clean radix-4,conditional-gaussian,False,True,-130.13142729643909,True,conditional Gaussian screen,True,661188608
+hybrid-grouped-rev-ld,256,8,10,6.4308405093,0.0687612551,lower-W clean radix-4,conditional-gaussian,False,True,-130.13142729643909,True,conditional Gaussian screen,True,671350784
+hybrid-grouped-rev-ld,256,16,10,2.8171278988,0.0157355675,lower-W clean radix-4,conditional-gaussian,False,True,-130.13142729643909,True,conditional Gaussian screen,True,702468096
+hybrid-grouped-rev-ld,256,32,10,1.6737195204,0.0189132233,lower-W clean radix-4,conditional-gaussian,False,True,-130.13142729643909,True,conditional Gaussian screen,True,770985984
+hybrid-grouped-rev-ld,256,64,10,1.5509268602,0.0164600165,lower-W clean radix-4,conditional-gaussian,False,True,-130.13142729643909,True,conditional Gaussian screen,True,906186752
+hybrid-grouped-rev-mvb,16,1,10,1.2233912303,0.0047001906,lower-W clean radix-4,conditional-gaussian,False,True,-145.5195944794826,True,conditional Gaussian screen,True,629166080
+hybrid-grouped-rev-mvb,16,2,10,0.6385120545,0.0021459994,lower-W clean radix-4,conditional-gaussian,False,True,-145.5195944794826,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-mvb,16,4,10,0.3703211780,0.0029310346,lower-W clean radix-4,conditional-gaussian,False,True,-145.5195944794826,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-mvb,16,8,10,0.2029639547,0.0006347527,lower-W clean radix-4,conditional-gaussian,False,True,-145.5195944794826,True,conditional Gaussian screen,True,629166080
+hybrid-grouped-rev-mvb,16,16,10,0.1588320796,0.0139557056,lower-W clean radix-4,conditional-gaussian,False,True,-145.5195944794826,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-mvb,16,32,10,0.1619455470,0.0088922628,lower-W clean radix-4,conditional-gaussian,False,True,-145.5195944794826,True,conditional Gaussian screen,True,628813824
+hybrid-grouped-rev-mvb,16,64,10,0.1844383714,0.0086587778,lower-W clean radix-4,conditional-gaussian,False,True,-145.5195944794826,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-mvb,32,1,10,2.5275588088,0.0114085823,lower-W clean radix-4,conditional-gaussian,False,True,-142.6531632548211,True,conditional Gaussian screen,True,629178368
+hybrid-grouped-rev-mvb,32,2,10,1.3076139962,0.0070986038,lower-W clean radix-4,conditional-gaussian,False,True,-142.6531632548211,True,conditional Gaussian screen,True,629170176
+hybrid-grouped-rev-mvb,32,4,10,0.7665114093,0.0047335625,lower-W clean radix-4,conditional-gaussian,False,True,-142.6531632548211,True,conditional Gaussian screen,True,628645888
+hybrid-grouped-rev-mvb,32,8,10,0.4277220176,0.0012122807,lower-W clean radix-4,conditional-gaussian,False,True,-142.6531632548211,True,conditional Gaussian screen,True,629174272
+hybrid-grouped-rev-mvb,32,16,10,0.2596289440,0.0167050649,lower-W clean radix-4,conditional-gaussian,False,True,-142.6531632548211,True,conditional Gaussian screen,True,628649984
+hybrid-grouped-rev-mvb,32,32,10,0.1977679014,0.0150357878,lower-W clean radix-4,conditional-gaussian,False,True,-142.6531632548211,True,conditional Gaussian screen,True,628654080
+hybrid-grouped-rev-mvb,32,64,10,0.2427772994,0.0125933243,lower-W clean radix-4,conditional-gaussian,False,True,-142.6531632548211,True,conditional Gaussian screen,True,676765696
+hybrid-grouped-rev-mvb,64,1,10,5.1896419293,0.0176982785,lower-W clean radix-4,conditional-gaussian,False,True,-136.1185901644272,True,conditional Gaussian screen,True,629186560
+hybrid-grouped-rev-mvb,64,2,10,2.6736758285,0.0063718813,lower-W clean radix-4,conditional-gaussian,False,True,-136.1185901644272,True,conditional Gaussian screen,True,628666368
+hybrid-grouped-rev-mvb,64,4,10,1.5433603112,0.0047859679,lower-W clean radix-4,conditional-gaussian,False,True,-136.1185901644272,True,conditional Gaussian screen,True,628666368
+hybrid-grouped-rev-mvb,64,8,10,0.8723456725,0.0075274056,lower-W clean radix-4,conditional-gaussian,False,True,-136.1185901644272,True,conditional Gaussian screen,True,629190656
+hybrid-grouped-rev-mvb,64,16,10,0.4946362307,0.0163145603,lower-W clean radix-4,conditional-gaussian,False,True,-136.1185901644272,True,conditional Gaussian screen,True,629186560
+hybrid-grouped-rev-mvb,64,32,10,0.2890152781,0.0058742198,lower-W clean radix-4,conditional-gaussian,False,True,-136.1185901644272,True,conditional Gaussian screen,True,670089216
+hybrid-grouped-rev-mvb,64,64,10,0.3336956890,0.0094988685,lower-W clean radix-4,conditional-gaussian,False,True,-136.1185901644272,True,conditional Gaussian screen,True,761032704
+hybrid-grouped-rev-mvb,128,1,10,11.8440075574,0.0437031010,lower-W clean radix-4,conditional-gaussian,False,True,-133.43679788398006,True,conditional Gaussian screen,True,629268480
+hybrid-grouped-rev-mvb,128,2,10,6.0556045407,0.0106696979,lower-W clean radix-4,conditional-gaussian,False,True,-133.43679788398006,True,conditional Gaussian screen,True,629268480
+hybrid-grouped-rev-mvb,128,4,10,3.4415790828,0.0083307793,lower-W clean radix-4,conditional-gaussian,False,True,-133.43679788398006,True,conditional Gaussian screen,True,628744192
+hybrid-grouped-rev-mvb,128,8,10,1.9344728295,0.0147688249,lower-W clean radix-4,conditional-gaussian,False,True,-133.43679788398006,True,conditional Gaussian screen,True,629268480
+hybrid-grouped-rev-mvb,128,16,10,1.0890978911,0.0152269911,lower-W clean radix-4,conditional-gaussian,False,True,-133.43679788398006,True,conditional Gaussian screen,True,631443456
+hybrid-grouped-rev-mvb,128,32,10,0.6974160567,0.0242615124,lower-W clean radix-4,conditional-gaussian,False,True,-133.43679788398006,True,conditional Gaussian screen,True,701669376
+hybrid-grouped-rev-mvb,128,64,10,0.6424627323,0.0113912645,lower-W clean radix-4,conditional-gaussian,False,True,-133.43679788398006,True,conditional Gaussian screen,True,822951936
+hybrid-grouped-rev-mvb,256,1,10,28.6629392345,0.1548021346,lower-W clean radix-4,conditional-gaussian,False,True,-131.16346635797112,True,conditional Gaussian screen,True,729546752
+hybrid-grouped-rev-mvb,256,2,10,14.6253728101,0.0187522449,lower-W clean radix-4,conditional-gaussian,False,True,-131.16346635797112,True,conditional Gaussian screen,True,662413312
+hybrid-grouped-rev-mvb,256,4,10,8.6495018430,0.0225875207,lower-W clean radix-4,conditional-gaussian,False,True,-131.16346635797112,True,conditional Gaussian screen,True,660787200
+hybrid-grouped-rev-mvb,256,8,10,5.8087329530,0.0430908698,lower-W clean radix-4,conditional-gaussian,False,True,-131.16346635797112,True,conditional Gaussian screen,True,671756288
+hybrid-grouped-rev-mvb,256,16,10,2.4854223705,0.0214657226,lower-W clean radix-4,conditional-gaussian,False,True,-131.16346635797112,True,conditional Gaussian screen,True,704487424
+hybrid-grouped-rev-mvb,256,32,10,1.4748958349,0.0174268098,lower-W clean radix-4,conditional-gaussian,False,True,-131.16346635797112,True,conditional Gaussian screen,True,782635008
+hybrid-grouped-rev-mvb,256,64,10,1.3745188257,0.0163451754,lower-W clean radix-4,conditional-gaussian,False,True,-131.16346635797112,True,conditional Gaussian screen,True,955236352
+parmesan,16,1,10,9.3132031078,0.0067756326,full redundant signed binary,native-unanalysed,False,True,-30.72,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,126070784
+parmesan,16,2,10,4.9411504658,0.0098245199,full redundant signed binary,native-unanalysed,False,True,-30.72,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,125521920
+parmesan,16,4,10,2.6138286509,0.0174079035,full redundant signed binary,native-unanalysed,False,True,-30.72,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,126529536
+parmesan,16,8,10,1.5317442320,0.0215858310,full redundant signed binary,native-unanalysed,False,True,-30.72,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,127922176
+parmesan,16,16,10,0.8915123102,0.0179716027,full redundant signed binary,native-unanalysed,False,True,-30.72,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,129409024
+parmesan,16,32,10,0.5072878616,0.0178182047,full redundant signed binary,native-unanalysed,False,True,-30.72,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,132964352
+parmesan,16,64,10,0.6573686483,0.0266900111,full redundant signed binary,native-unanalysed,False,True,-30.72,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,137220096
+parmesan,32,1,10,33.7497307988,0.0179131644,full redundant signed binary,native-unanalysed,False,True,-28.86,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,148623360
+parmesan,32,2,10,17.7011900611,0.0154862039,full redundant signed binary,native-unanalysed,False,True,-28.86,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,150831104
+parmesan,32,4,10,9.1849831797,0.0358661014,full redundant signed binary,native-unanalysed,False,True,-28.86,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,151449600
+parmesan,32,8,10,5.2652955988,0.0289816451,full redundant signed binary,native-unanalysed,False,True,-28.86,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,152096768
+parmesan,32,16,10,3.0084741751,0.0257967692,full redundant signed binary,native-unanalysed,False,True,-28.86,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,152961024
+parmesan,32,32,10,1.8024139587,0.0186457093,full redundant signed binary,native-unanalysed,False,True,-28.86,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,159657984
+parmesan,32,64,10,1.7263127511,0.0373621282,full redundant signed binary,native-unanalysed,False,True,-28.86,False,"Gaussian model of TFHE-rs 0.5.4 M4_C0 (about 2^-40 per PBS) over 725 / 2617 PBS, union bound",True,165855232
+st-reported-r2,16,1,10,0.8551565740,0.0030098922,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,249278464
+st-reported-r2,16,2,10,0.4582723069,0.0015348770,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,250232832
+st-reported-r2,16,4,10,0.2391847992,0.0013074159,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,257789952
+st-reported-r2,16,8,10,0.1392394307,0.0007457621,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,267522048
+st-reported-r2,16,16,10,0.0974086121,0.0034120400,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,291975168
+st-reported-r2,16,32,10,0.0985397741,0.0018876599,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,323076096
+st-reported-r2,16,64,10,0.1120919371,0.0115444710,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,345378816
+st-reported-r2,32,1,10,3.0129104640,0.0041375263,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,271003648
+st-reported-r2,32,2,10,1.5702224919,0.0038084842,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,273014784
+st-reported-r2,32,4,10,0.8049512033,0.0032309725,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,279535616
+st-reported-r2,32,8,10,0.4533457416,0.0012866043,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,291975168
+st-reported-r2,32,16,10,0.2779368527,0.0083147343,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,314679296
+st-reported-r2,32,32,10,0.2071038457,0.0070123925,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,363618304
+st-reported-r2,32,64,10,0.2305145511,0.0112606094,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,447582208
+st-reported-r2,64,1,10,11.1602887233,0.0150710446,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,325107712
+st-reported-r2,64,2,10,5.7857135328,0.0098568803,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,326107136
+st-reported-r2,64,4,10,2.9495560351,0.0065103056,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,327548928
+st-reported-r2,64,8,10,1.6389359537,0.0010767434,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,333664256
+st-reported-r2,64,16,10,0.9113597974,0.0143653012,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,354394112
+st-reported-r2,64,32,10,0.5676943893,0.0109731743,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,409006080
+st-reported-r2,64,64,10,0.5004259090,0.0075092314,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,496697344
+st-reported-r2,128,1,10,43.3595910286,0.0322315230,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,471138304
+st-reported-r2,128,2,10,22.3144613281,0.0339329511,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,471977984
+st-reported-r2,128,4,10,11.2781308256,0.0183607398,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,473939968
+st-reported-r2,128,8,10,6.2694654647,0.0026967453,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,476913664
+st-reported-r2,128,16,10,3.2847033224,0.0119573487,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,487931904
+st-reported-r2,128,32,10,1.9133497994,0.0123469730,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,526151680
+st-reported-r2,128,64,10,1.5711361763,0.0159227779,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,579993600
+st-reported-r2,256,1,10,168.7672423978,0.5959536582,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,915226624
+st-reported-r2,256,2,10,87.4182107338,0.5271443924,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,892534784
+st-reported-r2,256,4,10,44.2534877082,0.0328852484,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,894971904
+st-reported-r2,256,8,10,24.5148925524,0.0944937602,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,898195456
+st-reported-r2,256,16,10,12.4268541268,0.0349419778,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,929718272
+st-reported-r2,256,32,10,7.2942933561,0.0484843829,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,960847872
+st-reported-r2,256,64,10,5.9745616907,0.0609546049,lower-W extracted-key CC2 at delta 2^52,unverifiable-paper-parameters,False,True,nan,False,unverifiable: paper Table 2 parameters with assumed noise and CC2 delta 2^52; screen not applicable,True,997294080
+st-sign-retuned,16,1,10,1.1055134821,0.0026686302,lower-W extracted-key CC2,conditional-gaussian,False,True,-140.73972641400647,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,16,2,10,0.5918697965,0.0010300516,lower-W extracted-key CC2,conditional-gaussian,False,True,-140.73972641400647,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,16,4,10,0.3087479678,0.0027447810,lower-W extracted-key CC2,conditional-gaussian,False,True,-140.73972641400647,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,16,8,10,0.1795480412,0.0011045815,lower-W extracted-key CC2,conditional-gaussian,False,True,-140.73972641400647,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,16,16,10,0.1188689063,0.0012892126,lower-W extracted-key CC2,conditional-gaussian,False,True,-140.73972641400647,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,16,32,10,0.1191206617,0.0024187301,lower-W extracted-key CC2,conditional-gaussian,False,True,-140.73972641400647,True,conditional Gaussian screen,True,364515328
+st-sign-retuned,16,64,10,0.1284904145,0.0113719763,lower-W extracted-key CC2,conditional-gaussian,False,True,-140.73972641400647,True,conditional Gaussian screen,True,376946688
+st-sign-retuned,32,1,10,3.9156527136,0.0063443921,lower-W extracted-key CC2,conditional-gaussian,False,True,-138.7587997064832,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,32,2,10,2.0190950309,0.0028341903,lower-W extracted-key CC2,conditional-gaussian,False,True,-138.7587997064832,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,32,4,10,1.0366236937,0.0044167378,lower-W extracted-key CC2,conditional-gaussian,False,True,-138.7587997064832,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,32,8,10,0.5860191529,0.0017104753,lower-W extracted-key CC2,conditional-gaussian,False,True,-138.7587997064832,True,conditional Gaussian screen,True,343932928
+st-sign-retuned,32,16,10,0.3593914254,0.0192754814,lower-W extracted-key CC2,conditional-gaussian,False,True,-138.7587997064832,True,conditional Gaussian screen,True,347996160
+st-sign-retuned,32,32,10,0.2586323024,0.0095686667,lower-W extracted-key CC2,conditional-gaussian,False,True,-138.7587997064832,True,conditional Gaussian screen,True,399060992
+st-sign-retuned,32,64,10,0.2871022515,0.0123462748,lower-W extracted-key CC2,conditional-gaussian,False,True,-138.7587997064832,True,conditional Gaussian screen,True,479170560
+st-sign-retuned,64,1,10,14.0630262004,0.0103907201,lower-W extracted-key CC2,conditional-gaussian,False,True,-136.7587753103185,True,conditional Gaussian screen,True,358133760
+st-sign-retuned,64,2,10,7.3672375991,0.0131822993,lower-W extracted-key CC2,conditional-gaussian,False,True,-136.7587753103185,True,conditional Gaussian screen,True,359063552
+st-sign-retuned,64,4,10,3.7609357971,0.0069993178,lower-W extracted-key CC2,conditional-gaussian,False,True,-136.7587753103185,True,conditional Gaussian screen,True,361070592
+st-sign-retuned,64,8,10,2.1118975051,0.0019175701,lower-W extracted-key CC2,conditional-gaussian,False,True,-136.7587753103185,True,conditional Gaussian screen,True,368320512
+st-sign-retuned,64,16,10,1.1568903260,0.0173467676,lower-W extracted-key CC2,conditional-gaussian,False,True,-136.7587753103185,True,conditional Gaussian screen,True,388878336
+st-sign-retuned,64,32,10,0.7341973552,0.0161054420,lower-W extracted-key CC2,conditional-gaussian,False,True,-136.7587753103185,True,conditional Gaussian screen,True,434286592
+st-sign-retuned,64,64,10,0.6356076217,0.0079293097,lower-W extracted-key CC2,conditional-gaussian,False,True,-136.7587753103185,True,conditional Gaussian screen,True,530702336
+st-sign-retuned,128,1,10,53.9767301359,0.0407294536,lower-W extracted-key CC2,conditional-gaussian,False,True,-134.74708794392666,True,conditional Gaussian screen,True,503967744
+st-sign-retuned,128,2,10,28.1673266793,0.0382222718,lower-W extracted-key CC2,conditional-gaussian,False,True,-134.74708794392666,True,conditional Gaussian screen,True,505044992
+st-sign-retuned,128,4,10,14.2979125846,0.0185372586,lower-W extracted-key CC2,conditional-gaussian,False,True,-134.74708794392666,True,conditional Gaussian screen,True,507072512
+st-sign-retuned,128,8,10,8.1178307118,0.0101415753,lower-W extracted-key CC2,conditional-gaussian,False,True,-134.74708794392666,True,conditional Gaussian screen,True,510320640
+st-sign-retuned,128,16,10,4.1483205325,0.0275191883,lower-W extracted-key CC2,conditional-gaussian,False,True,-134.74708794392666,True,conditional Gaussian screen,True,521105408
+st-sign-retuned,128,32,10,2.4129823327,0.0285084063,lower-W extracted-key CC2,conditional-gaussian,False,True,-134.74708794392666,True,conditional Gaussian screen,True,558407680
+st-sign-retuned,128,64,10,1.9973734420,0.0131543651,lower-W extracted-key CC2,conditional-gaussian,False,True,-134.74708794392666,True,conditional Gaussian screen,True,617054208
+st-sign-retuned,256,1,15,211.5124713853,1.1495705588,lower-W extracted-key CC2,conditional-gaussian,False,True,-132.7152962639438,True,conditional Gaussian screen,True,948006912
+st-sign-retuned,256,2,10,109.6512525903,0.1207993413,lower-W extracted-key CC2,conditional-gaussian,False,True,-132.7152962639438,True,conditional Gaussian screen,True,925970432
+st-sign-retuned,256,4,10,55.6459014374,0.2233488805,lower-W extracted-key CC2,conditional-gaussian,False,True,-132.7152962639438,True,conditional Gaussian screen,True,927211520
+st-sign-retuned,256,8,10,31.3814332997,0.0584805513,lower-W extracted-key CC2,conditional-gaussian,False,True,-132.7152962639438,True,conditional Gaussian screen,True,931500032
+st-sign-retuned,256,16,10,15.7999666034,0.0289319630,lower-W extracted-key CC2,conditional-gaussian,False,True,-132.7152962639438,True,conditional Gaussian screen,True,962351104
+st-sign-retuned,256,32,10,9.1225643418,0.0327998584,lower-W extracted-key CC2,conditional-gaussian,False,True,-132.7152962639438,True,conditional Gaussian screen,True,996745216
+st-sign-retuned,256,64,10,7.4783778403,0.0761178983,lower-W extracted-key CC2,conditional-gaussian,False,True,-132.7152962639438,True,conditional Gaussian screen,True,1032060928
+tfhe-rs,16,1,10,1.7879817072,0.0034201755,lower-W clean radix-4,library-per-PBS,False,True,-120.84861086058909,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,135532544
+tfhe-rs,16,2,10,0.9448626944,0.0021866007,lower-W clean radix-4,library-per-PBS,False,True,-120.84861086058909,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,135061504
+tfhe-rs,16,4,10,0.5567229579,0.0023435343,lower-W clean radix-4,library-per-PBS,False,True,-120.84861086058909,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,135876608
+tfhe-rs,16,8,10,0.3080075890,0.0010353670,lower-W clean radix-4,library-per-PBS,False,True,-120.84861086058909,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,139022336
+tfhe-rs,16,16,10,0.2206375484,0.0075955174,lower-W clean radix-4,library-per-PBS,False,True,-120.84861086058909,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,141488128
+tfhe-rs,16,32,10,0.1714255116,0.0097977313,lower-W clean radix-4,library-per-PBS,False,True,-120.84861086058909,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,143687680
+tfhe-rs,16,64,10,0.1836050523,0.0105936543,lower-W clean radix-4,library-per-PBS,False,True,-120.84861086058909,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,149114880
+tfhe-rs,32,1,10,7.0573125160,0.0056832254,lower-W clean radix-4,library-per-PBS,False,True,-118.8768691206306,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,142168064
+tfhe-rs,32,2,10,3.6647714339,0.0022141934,lower-W clean radix-4,library-per-PBS,False,True,-118.8768691206306,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,142229504
+tfhe-rs,32,4,10,1.9936844270,0.0082648943,lower-W clean radix-4,library-per-PBS,False,True,-118.8768691206306,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,145100800
+tfhe-rs,32,8,10,1.0975843877,0.0013889093,lower-W clean radix-4,library-per-PBS,False,True,-118.8768691206306,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,145313792
+tfhe-rs,32,16,10,0.6131696986,0.0175115552,lower-W clean radix-4,library-per-PBS,False,True,-118.8768691206306,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,150859776
+tfhe-rs,32,32,10,0.3776816007,0.0076126377,lower-W clean radix-4,library-per-PBS,False,True,-118.8768691206306,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,155844608
+tfhe-rs,32,64,10,0.4130750337,0.0102589936,lower-W clean radix-4,library-per-PBS,False,True,-118.8768691206306,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,162512896
+tfhe-rs,64,1,10,28.0128718581,0.0188805422,lower-W clean radix-4,library-per-PBS,False,True,-116.91542896716165,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,168013824
+tfhe-rs,64,2,10,14.5049616860,0.0069216407,lower-W clean radix-4,library-per-PBS,False,True,-116.91542896716165,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,168198144
+tfhe-rs,64,4,10,7.5698633319,0.0175202320,lower-W clean radix-4,library-per-PBS,False,True,-116.91542896716165,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,178434048
+tfhe-rs,64,8,10,4.1487382846,0.0105678263,lower-W clean radix-4,library-per-PBS,False,True,-116.91542896716165,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,169517056
+tfhe-rs,64,16,10,2.1839258520,0.0215717450,lower-W clean radix-4,library-per-PBS,False,True,-116.91542896716165,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,169783296
+tfhe-rs,64,32,10,1.2691147355,0.0150335764,lower-W clean radix-4,library-per-PBS,False,True,-116.91542896716165,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,172498944
+tfhe-rs,64,64,10,1.1847087736,0.0108123573,lower-W clean radix-4,library-per-PBS,False,True,-116.91542896716165,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,196239360
+tfhe-rs,128,1,10,111.3280161659,0.1694559489,lower-W clean radix-4,library-per-PBS,False,True,-114.9402700077627,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,270721024
+tfhe-rs,128,2,10,57.3900326311,0.0250107420,lower-W clean radix-4,library-per-PBS,False,True,-114.9402700077627,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,271519744
+tfhe-rs,128,4,10,29.5721077778,0.0422281768,lower-W clean radix-4,library-per-PBS,False,True,-114.9402700077627,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,314302464
+tfhe-rs,128,8,10,16.1537900950,0.0265680674,lower-W clean radix-4,library-per-PBS,False,True,-114.9402700077627,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,294510592
+tfhe-rs,128,16,10,8.3693331740,0.0156556442,lower-W clean radix-4,library-per-PBS,False,True,-114.9402700077627,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,272936960
+tfhe-rs,128,32,10,4.8377737052,0.0190354088,lower-W clean radix-4,library-per-PBS,False,True,-114.9402700077627,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,273752064
+tfhe-rs,128,64,10,4.2722557031,0.0181176986,lower-W clean radix-4,library-per-PBS,False,True,-114.9402700077627,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,276672512
+tfhe-rs,256,1,10,445.1153315002,3.8339523833,lower-W clean radix-4,library-per-PBS,False,True,-112.94888933794614,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,680656896
+tfhe-rs,256,2,10,227.7238502005,0.1795202752,lower-W clean radix-4,library-per-PBS,False,True,-112.94888933794614,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,678957056
+tfhe-rs,256,4,10,116.9339682716,0.3711169402,lower-W clean radix-4,library-per-PBS,False,True,-112.94888933794614,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,680022016
+tfhe-rs,256,8,13,64.8425950196,0.3468587127,lower-W clean radix-4,library-per-PBS,False,True,-112.94888933794614,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,704110592
+tfhe-rs,256,16,10,32.7675574201,0.0937575764,lower-W clean radix-4,library-per-PBS,False,True,-112.94888933794614,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,719851520
+tfhe-rs,256,32,10,18.9073755447,0.0726977291,lower-W clean radix-4,library-per-PBS,False,True,-112.94888933794614,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,682254336
+tfhe-rs,256,64,10,16.9350098146,0.1077611316,lower-W clean radix-4,library-per-PBS,False,True,-112.94888933794614,False,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,680108032
+tfhe-rs-ks28,16,1,10,1.9140763080,0.0054812233,lower-W clean radix-4,model-per-PBS,False,True,-140.89031752687896,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,178200576
+tfhe-rs-ks28,16,2,10,1.0062021260,0.0019936450,lower-W clean radix-4,model-per-PBS,False,True,-140.89031752687896,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,178434048
+tfhe-rs-ks28,16,4,10,0.5870457533,0.0028888034,lower-W clean radix-4,model-per-PBS,False,True,-140.89031752687896,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,178765824
+tfhe-rs-ks28,16,8,10,0.3232794169,0.0009210539,lower-W clean radix-4,model-per-PBS,False,True,-140.89031752687896,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,180723712
+tfhe-rs-ks28,16,16,10,0.2269707211,0.0072789561,lower-W clean radix-4,model-per-PBS,False,True,-140.89031752687896,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,183287808
+tfhe-rs-ks28,16,32,10,0.1888142471,0.0083410683,lower-W clean radix-4,model-per-PBS,False,True,-140.89031752687896,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,185491456
+tfhe-rs-ks28,16,64,10,0.1955954628,0.0090783587,lower-W clean radix-4,model-per-PBS,False,True,-140.89031752687896,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,189374464
+tfhe-rs-ks28,32,1,10,7.6203184951,0.0627335595,lower-W clean radix-4,model-per-PBS,False,True,-138.91857578692048,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,184774656
+tfhe-rs-ks28,32,2,10,3.9105643490,0.0047934651,lower-W clean radix-4,model-per-PBS,False,True,-138.91857578692048,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,184758272
+tfhe-rs-ks28,32,4,10,2.1114224503,0.0084144417,lower-W clean radix-4,model-per-PBS,False,True,-138.91857578692048,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,185491456
+tfhe-rs-ks28,32,8,10,1.1505538256,0.0006988916,lower-W clean radix-4,model-per-PBS,False,True,-138.91857578692048,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,186204160
+tfhe-rs-ks28,32,16,10,0.6341792377,0.0065581558,lower-W clean radix-4,model-per-PBS,False,True,-138.91857578692048,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,190279680
+tfhe-rs-ks28,32,32,10,0.4117074634,0.0094816146,lower-W clean radix-4,model-per-PBS,False,True,-138.91857578692048,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,196452352
+tfhe-rs-ks28,32,64,10,0.4294062598,0.0099447123,lower-W clean radix-4,model-per-PBS,False,True,-138.91857578692048,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,200261632
+tfhe-rs-ks28,64,1,10,29.7577975225,0.0846441799,lower-W clean radix-4,model-per-PBS,False,True,-136.95713563345151,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,210640896
+tfhe-rs-ks28,64,2,10,15.3710044842,0.0166511045,lower-W clean radix-4,model-per-PBS,False,True,-136.95713563345151,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,210882560
+tfhe-rs-ks28,64,4,10,8.0046946948,0.0165581544,lower-W clean radix-4,model-per-PBS,False,True,-136.95713563345151,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,215564288
+tfhe-rs-ks28,64,8,10,4.3488326088,0.0118223488,lower-W clean radix-4,model-per-PBS,False,True,-136.95713563345151,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,218599424
+tfhe-rs-ks28,64,16,10,2.2891001470,0.0269150654,lower-W clean radix-4,model-per-PBS,False,True,-136.95713563345151,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,213155840
+tfhe-rs-ks28,64,32,10,1.3455591080,0.0234842994,lower-W clean radix-4,model-per-PBS,False,True,-136.95713563345151,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,216973312
+tfhe-rs-ks28,64,64,10,1.2461384550,0.0324598412,lower-W clean radix-4,model-per-PBS,False,True,-136.95713563345151,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,238518272
+tfhe-rs-ks28,128,1,10,118.3647041152,0.2851783634,lower-W clean radix-4,model-per-PBS,False,True,-134.9819766740526,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,314159104
+tfhe-rs-ks28,128,2,10,60.7895152945,0.0880315763,lower-W clean radix-4,model-per-PBS,False,True,-134.9819766740526,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,313614336
+tfhe-rs-ks28,128,4,10,31.2670887535,0.1097874049,lower-W clean radix-4,model-per-PBS,False,True,-134.9819766740526,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,314060800
+tfhe-rs-ks28,128,8,10,16.8845856139,0.0318751071,lower-W clean radix-4,model-per-PBS,False,True,-134.9819766740526,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,317632512
+tfhe-rs-ks28,128,16,10,8.7827298701,0.1092637108,lower-W clean radix-4,model-per-PBS,False,True,-134.9819766740526,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,314085376
+tfhe-rs-ks28,128,32,10,5.1539355840,0.0358525181,lower-W clean radix-4,model-per-PBS,False,True,-134.9819766740526,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,316088320
+tfhe-rs-ks28,128,64,10,4.6430185479,0.0851035541,lower-W clean radix-4,model-per-PBS,False,True,-134.9819766740526,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,321839104
+tfhe-rs-ks28,256,1,10,473.6067567836,3.6279741454,lower-W clean radix-4,model-per-PBS,False,True,-132.990596004236,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,723181568
+tfhe-rs-ks28,256,2,10,242.1693115810,0.6307936127,lower-W clean radix-4,model-per-PBS,False,True,-132.990596004236,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,720945152
+tfhe-rs-ks28,256,4,10,123.9710577303,0.2247909026,lower-W clean radix-4,model-per-PBS,False,True,-132.990596004236,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,722403328
+tfhe-rs-ks28,256,8,13,67.6716591984,0.6073736273,lower-W clean radix-4,model-per-PBS,False,True,-132.990596004236,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,741191680
+tfhe-rs-ks28,256,16,10,34.1687466858,0.1783275767,lower-W clean radix-4,model-per-PBS,False,True,-132.990596004236,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,762167296
+tfhe-rs-ks28,256,32,10,20.3999717674,0.1381001990,lower-W clean radix-4,model-per-PBS,False,True,-132.990596004236,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,726118400
+tfhe-rs-ks28,256,64,10,18.1367003890,0.2138257048,lower-W clean radix-4,model-per-PBS,False,True,-132.990596004236,True,"per-PBS model estimate at 17 V_PBS + log2(measured PBS count), union bound",True,725643264
+trifan,16,1,10,4.6804471181,0.0115780723,lower-W bits,library-per-PBS,False,True,-119.5712901558848,False,"per-PBS library label + log2(logical LUT calls), union bound",True,176160768
+trifan,16,2,10,2.5535341578,0.0046477780,lower-W bits,library-per-PBS,False,True,-119.5712901558848,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,16,4,10,1.4436559940,0.0034812204,lower-W bits,library-per-PBS,False,True,-119.5712901558848,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,16,8,10,0.9517849308,0.0073476940,lower-W bits,library-per-PBS,False,True,-119.5712901558848,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174587904
+trifan,16,16,10,0.7061133293,0.0225335465,lower-W bits,library-per-PBS,False,True,-119.5712901558848,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175112192
+trifan,16,32,10,0.7427438022,0.0099354586,lower-W bits,library-per-PBS,False,True,-119.5712901558848,False,"per-PBS library label + log2(logical LUT calls), union bound",True,171966464
+trifan,16,64,10,0.7711710185,0.0213512215,lower-W bits,library-per-PBS,False,True,-119.5712901558848,False,"per-PBS library label + log2(logical LUT calls), union bound",True,173539328
+trifan,32,1,10,18.3278413951,0.0436385083,lower-W bits,library-per-PBS,False,True,-117.58608715781288,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,32,2,10,9.8145705378,0.0136624287,lower-W bits,library-per-PBS,False,True,-117.58608715781288,False,"per-PBS library label + log2(logical LUT calls), union bound",True,176160768
+trifan,32,4,10,5.2738407597,0.0231186888,lower-W bits,library-per-PBS,False,True,-117.58608715781288,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,32,8,10,3.2303873385,0.0147715134,lower-W bits,library-per-PBS,False,True,-117.58608715781288,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174063616
+trifan,32,16,10,2.0882076669,0.0169358985,lower-W bits,library-per-PBS,False,True,-117.58608715781288,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174063616
+trifan,32,32,10,1.5100561721,0.0219582162,lower-W bits,library-per-PBS,False,True,-117.58608715781288,False,"per-PBS library label + log2(logical LUT calls), union bound",True,171966464
+trifan,32,64,10,1.7558941380,0.0453126273,lower-W bits,library-per-PBS,False,True,-117.58608715781288,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174063616
+trifan,64,1,10,73.1013471151,0.2277007996,lower-W bits,library-per-PBS,False,True,-115.59354296273193,False,"per-PBS library label + log2(logical LUT calls), union bound",True,176160768
+trifan,64,2,10,38.6360792034,0.0333877007,lower-W bits,library-per-PBS,False,True,-115.59354296273193,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,64,4,10,20.1463955030,0.0173321905,lower-W bits,library-per-PBS,False,True,-115.59354296273193,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,64,8,10,11.9195686344,0.0253672630,lower-W bits,library-per-PBS,False,True,-115.59354296273193,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174063616
+trifan,64,16,10,6.9942265106,0.0308794823,lower-W bits,library-per-PBS,False,True,-115.59354296273193,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174587904
+trifan,64,32,10,4.5767474857,0.0259487696,lower-W bits,library-per-PBS,False,True,-115.59354296273193,False,"per-PBS library label + log2(logical LUT calls), union bound",True,173539328
+trifan,64,64,10,4.0334396656,0.0383820920,lower-W bits,library-per-PBS,False,True,-115.59354296273193,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174063616
+trifan,128,1,10,291.1386794496,2.5344398730,lower-W bits,library-per-PBS,False,True,-113.59728536441774,False,"per-PBS library label + log2(logical LUT calls), union bound",True,176160768
+trifan,128,2,10,152.9124445153,0.1718048477,lower-W bits,library-per-PBS,False,True,-113.59728536441774,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175112192
+trifan,128,4,10,78.7215581511,0.1352310795,lower-W bits,library-per-PBS,False,True,-113.59728536441774,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174587904
+trifan,128,8,10,45.1056971812,0.1877381143,lower-W bits,library-per-PBS,False,True,-113.59728536441774,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174063616
+trifan,128,16,10,25.1078179183,0.0943392583,lower-W bits,library-per-PBS,False,True,-113.59728536441774,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175112192
+trifan,128,32,10,15.5295116652,0.0755497789,lower-W bits,library-per-PBS,False,True,-113.59728536441774,False,"per-PBS library label + log2(logical LUT calls), union bound",True,173539328
+trifan,128,64,10,13.0087381591,0.0610795886,lower-W bits,library-per-PBS,False,True,-113.59728536441774,False,"per-PBS library label + log2(logical LUT calls), union bound",True,176160768
+trifan,256,1,12,1166.7909555193,4.3262415807,lower-W bits,library-per-PBS,False,True,-111.59916021203819,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,256,2,10,608.4976643846,2.3139112236,lower-W bits,library-per-PBS,False,True,-111.59916021203819,False,"per-PBS library label + log2(logical LUT calls), union bound",True,175636480
+trifan,256,4,10,310.9991107002,0.4105947006,lower-W bits,library-per-PBS,False,True,-111.59916021203819,False,"per-PBS library label + log2(logical LUT calls), union bound",True,176160768
+trifan,256,8,10,177.5724839521,0.8518314123,lower-W bits,library-per-PBS,False,True,-111.59916021203819,False,"per-PBS library label + log2(logical LUT calls), union bound",True,174063616
+trifan,256,16,10,94.5294191633,0.2867226933,lower-W bits,library-per-PBS,False,True,-111.59916021203819,False,"per-PBS library label + log2(logical LUT calls), union bound",True,176316416
+trifan,256,32,10,57.1681417328,0.1240522851,lower-W bits,library-per-PBS,False,True,-111.59916021203819,False,"per-PBS library label + log2(logical LUT calls), union bound",True,179023872
+trifan,256,64,10,45.5275950645,0.1879016609,lower-W bits,library-per-PBS,False,True,-111.59916021203819,False,"per-PBS library label + log2(logical LUT calls), union bound",True,184520704

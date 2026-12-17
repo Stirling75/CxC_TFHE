@@ -1,13 +1,14 @@
 """Table 6: compare the errors of decrypted intermediate ciphertexts in
 results/noise with the modeled variances, and write out/data/noise-ratios.csv
 and out/data/noise-kurtosis.csv."""
-import collections, csv, gzip, json, math, sys
+import collections, csv, gzip, math, sys
 from pathlib import Path
 HERE = Path(__file__).resolve().parent
 N = HERE.parent / "results" / "noise"
 sys.path.insert(0, str(HERE.parent / "code" / "scripts"))
 sys.path.insert(0, str(HERE.parent / "code" / "code" / "ring-variant-multiplier" / "model" / "bernard"))
 import cases
+from estimates import restoration_variances
 
 def rows(path):
     with gzip.open(path, "rt") as f:
@@ -33,10 +34,10 @@ for name, method in (("product-sum", "hybrid-grouped-rev-ld"), ("chunk-product",
     meas = max(sum(v) / len(v) for v in g.values())
     model = 2.0 ** cases.resolve(method, 16)["analysis"]["selector_log2_variance"]
     out.append(("selector", name, 16, meas / model))
-# reduction and final-addition inputs: mean of residual^2 / V_T per category
+# reduction and final-addition inputs: mean squared residual divided by the variance before key switching, by category
 for w in (64, 128, 256):
     d = N / "restoration" / f"w{w}"
-    model = json.load(open(d / "model.json"))["variances"]
+    model = restoration_variances(w)
     cats = collections.defaultdict(list)
     for r in rows(d / "probe.csv.gz"):
         wave, col, ev, unref = int(r["wave"]), int(r["column"]), int(r["event"]), int(r["unrefreshed"])

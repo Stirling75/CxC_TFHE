@@ -1,42 +1,4 @@
-# Summaries feeding the latency figures and tables, relative to this directory.
-# Later files override earlier ones for the same (method, width, threads).
-../results/trifan/w256-t1/summary.csv
-../results/trifan/w256-t2-64/summary.csv
-../results/controls/summary.csv
-../results/main/w16/summary.csv
-../results/main/w32/summary.csv
-../results/main/w64/summary.csv
-../results/main/w128/summary.csv
-../results/main/w256/summary.csv
-../results/parmesan/w16/summary.csv
-../results/parmesan/w32/summary.csv
-../results/trifan/w16/summary.csv
-../results/trifan/w32/summary.csv
-../results/trifan/w64/summary.csv
-../results/trifan/w128/summary.csv
-../results/bernard/w16/summary.csv
-../results/bernard/w32/summary.csv
-../results/bernard/w64/summary.csv
-../results/bernard/w128/summary.csv
-../results/bernard/w256/summary.csv
-../results/mvb/w16/summary.csv
-../results/mvb/w32/summary.csv
-../results/mvb/w64/summary.csv
-../results/mvb/w128/summary.csv
-../results/mvb/w256/summary.csv
-# Common-model revision: BFV with the encoding PBS (4,10), Shokri-Tsoutsos with the sign terminal read
-../results/bfv/w16/summary.csv
-../results/bfv/w32/summary.csv
-../results/bfv/w64/summary.csv
-../results/bfv/w128/summary.csv
-../results/bfv/w256/summary.csv
-../results/st-sign/st-sign-retuned-w16/summary.csv
-../results/st-sign/st-sign-retuned-w32/summary.csv
-../results/st-sign/st-sign-retuned-w64/summary.csv
-../results/st-sign/st-sign-retuned-w128/summary.csv
-../results/st-sign/st-sign-retuned-w256/summary.csv
-../results/st-sign/st-reported-r2-w16/summary.csv
-../results/st-sign/st-reported-r2-w32/summary.csv
-../results/st-sign/st-reported-r2-w64/summary.csv
-../results/st-sign/st-reported-r2-w128/summary.csv
-../results/st-sign/st-reported-r2-w256/summary.csv
+# The stage measurements include four controls and two methods also timed in the main comparison.
+# The pooled means take precedence. Table 8 reads stages/trials.csv directly.
+../results/pooled/stages/summary.csv
+../results/pooled/summary.csv

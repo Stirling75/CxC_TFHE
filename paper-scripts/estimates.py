@@ -52,27 +52,44 @@ def resolve_plan(m, w, plan):
         screen.assign_linear, screen.assign_mvb = assign, mvb
         cases.resolve.cache_clear()
 
-out, rows = {}, ["method,width,AB,AA"]
-for m in METHODS:
-    for w in WIDTHS:
-        r = cases.resolve(m, w)
-        mp = measured_plan(m, w)
-        if mp is not None and canon(mp) != canon(r["plan"]):
-            # The current scheduler would exchange equal-bound terms differently; the
-            # estimate must describe the schedule that was measured, so evaluate that one.
-            r = resolve_plan(m, w, mp)
-            print(m, w, "evaluated on the measured plan (scheduler now differs)", flush=True)
-        ab, aa = r["analysis"], r["analysis_identical"]
-        out[f"{m}|{w}"] = {
-            "AB": {k: ab.get(k) for k in KEYS}, "AA": {k: aa.get(k) for k in KEYS},
-            "reduction_pbs": ab["reduction_pbs"],
-            "final_addition_pbs": ab["final_addition_pbs"],
-        }
-        rows.append(f"{m},{w},{ab['conditional_union_log2']:.1f},{aa['conditional_union_log2']:.1f}")
-        print(m, w, "measured plan" if mp else "", f"AB={ab['conditional_union_log2']:.1f} AA={aa['conditional_union_log2']:.1f}", flush=True)
-(HERE / "out" / "data").mkdir(parents=True, exist_ok=True)
-(HERE / "out" / "data" / "failure-ours.csv").write_text("\n".join(rows) + "\n")
-dst = RES / "estimates" / "estimates.json" if "--save" in sys.argv else HERE / "out" / "estimates.json"
-dst.parent.mkdir(parents=True, exist_ok=True)
-dst.write_text(json.dumps(out, indent=1) + "\n")
-print("wrote", dst, "and out/data/failure-ours.csv")
+def restoration_variances(width):
+    """Pre-key-switch variances for the Table 6 residuals, in measurement order."""
+    method = "hybrid-grouped-rev-ld"
+    plan = measured_plan(method, width)
+    if plan is None or plan["width"] != width or plan["squaring"]:
+        raise ValueError(f"Expected a product-sum plan with two prepared operands at W={width}")
+    # Load the estimator before replaying the recorded grouping. A new schedule
+    # can assign terms with equal bounds to different groups.
+    cases.resolve(method, width)
+    return resolve_plan(method, width, plan)["model_variances"]
+
+
+def main():
+    out, rows = {}, ["method,width,AB,AA"]
+    for m in METHODS:
+        for w in WIDTHS:
+            r = cases.resolve(m, w)
+            mp = measured_plan(m, w)
+            if mp is not None and canon(mp) != canon(r["plan"]):
+                # The current scheduler would exchange equal-bound terms differently; the
+                # estimate must describe the schedule that was measured, so evaluate that one.
+                r = resolve_plan(m, w, mp)
+                print(m, w, "evaluated on the measured plan (scheduler now differs)", flush=True)
+            ab, aa = r["analysis"], r["analysis_identical"]
+            out[f"{m}|{w}"] = {
+                "AB": {k: ab.get(k) for k in KEYS}, "AA": {k: aa.get(k) for k in KEYS},
+                "reduction_pbs": ab["reduction_pbs"],
+                "final_addition_pbs": ab["final_addition_pbs"],
+            }
+            rows.append(f"{m},{w},{ab['conditional_union_log2']:.1f},{aa['conditional_union_log2']:.1f}")
+            print(m, w, "measured plan" if mp else "", f"AB={ab['conditional_union_log2']:.1f} AA={aa['conditional_union_log2']:.1f}", flush=True)
+    (HERE / "out" / "data").mkdir(parents=True, exist_ok=True)
+    (HERE / "out" / "data" / "failure-ours.csv").write_text("\n".join(rows) + "\n")
+    dst = RES / "estimates" / "estimates.json" if "--save" in sys.argv else HERE / "out" / "estimates.json"
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    dst.write_text(json.dumps(out, indent=1) + "\n")
+    print("wrote", dst, "and out/data/failure-ours.csv")
+
+
+if __name__ == "__main__":
+    main()
