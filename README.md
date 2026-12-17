@@ -110,7 +110,7 @@ each directory to the corresponding tables and figures in the paper.
 | `main/`, `mvb/`, `bernard/`, `trifan/`, `parmesan/`, `bfv/`, `st-sign/`, `controls/`, `planner/` | Original run records, schedules and operation counts | Reference data |
 | `estimates/` | Failure estimates of our configurations, on the measured schedules | Tables 5, 9, S3 |
 | `limit-sweep/` | Sweep of the limit L on linear digits | Fig. 4 |
-| `noise/` | Errors of decrypted intermediate ciphertexts. `noise/st/` holds those of the Shokri-Tsoutsos reconstruction (`python3 analyze.py`). Raw samples of `noise/st/` (6 MB) are only in the [anonymous repository](https://anonymous.4open.science/r/CxC_TFHE-BFE6). | Table 6, Section S3 |
+| `noise/` | Intermediate errors for Table 6 and measured second moments for the Shokri–Tsoutsos reconstruction | Table 6, Sections S2 and S3 |
 | `security/` | Lattice-estimator inputs and outputs | Table 3 |
 
 The main comparison uses 4,363 runs across 434 configurations. Every configuration
@@ -150,6 +150,14 @@ command with versions 2.3.5, 1.16.3 and 3.10.6, respectively. It checks all
 `out/noise-stats/`. For Table 6, both scripts recompute the variances before
 key switching on the recorded product-sum schedules. The intermediate errors
 come from multiplications with separately prepared operands.
+
+For Section S3, run `python3 results/noise/st/analyze.py` from the repository
+root. The script recomputes the model and calibrated estimates for all five
+widths. The last block gives the results for the sign read in the paper. The calibration
+uses the second moments recorded by stage and column in `analysis.json`.
+The individual samples for this reconstruction are not included. If all five
+`w*/probe.csv.gz` files are present, the script instead computes the moments
+from them and writes `analysis-from-probes.json`, preserving `analysis.json`.
 
 From `paper-scripts/`, you can also run `make sweep` to recompute the sweep in
 Figure 4 (this takes several minutes), or `python3 scaled_estimate.py` to

@@ -163,12 +163,36 @@ def calibrate(width, res, read="padded"):
             {"r_ks": r_ks, "r_src": r_src, "r_col_max": max(r_col.values()) if r_col else None})
 
 
+def recorded_moments(path, widths):
+    """Load only measured inputs. Recompute the model and calibrated estimates below."""
+    data = json.loads(path.read_text())
+    results = {}
+    for w in widths:
+        row = data[str(w)]
+        # JSON turns integer column numbers into strings. The model indexes them by integer.
+        columns = {int(c): value for c, value in row["columns"].items()}
+        if set(columns) != set(range(8, w)):
+            raise ValueError(f"Incomplete terminal-read measurements for W={w}")
+        results[w] = {
+            "stages": {k: {"sd_pre_log2": v["sd_pre_log2"]} for k, v in row["stages"].items()},
+            "columns": columns,
+        }
+    return results
+
+
 if __name__ == "__main__":
     D = Path(__file__).resolve().parent
-    results = {}
-    for w in (16, 32, 64, 128, 256):
-        p = D / f"w{w}" / "probe.csv.gz"
-        if p.exists():
+    widths = (16, 32, 64, 128, 256)
+    paths = {w: D / f"w{w}" / "probe.csv.gz" for w in widths}
+    missing = [str(p.relative_to(D)) for p in paths.values() if not p.is_file()]
+    if len(missing) == len(widths):
+        print("Using measured second moments from analysis.json (no individual samples).")
+        results = recorded_moments(D / "analysis.json", widths)
+    elif missing:
+        raise SystemExit("Incomplete set of probe files. Missing " + ", ".join(missing))
+    else:
+        results = {}
+        for w, p in paths.items():
             results[w] = analyze(w, p)
             ic = implied_cmux(w, results[w])
             if ic:
@@ -177,9 +201,7 @@ if __name__ == "__main__":
                 print(f"chain: {sel} selector uses; stage-10t var / uses = 2^{L2(c):.2f} "
                       f"(screen cmux 2^{L2(model_groups(w)[0]['variances']['cmux']):.2f}, per use 4*cmux)")
     print("\n=== Calibrated whole-multiplication log2 failure (per-event pre-MS variance rescaled by measured KS and source factors; MS model kept)")
-    for w in (16, 32, 64, 128, 256):
-        if w not in results:
-            continue
+    for w in widths:
         screen, cal, per, factors = calibrate(w, results[w])
         results[w]["calibrated"] = {"screen": screen, "calibrated": cal, "per_stage": per, **factors}
         print(f"W{w:3d}: screen {screen:7.1f} -> calibrated {cal:7.1f}  r_ks={factors['r_ks']:.3f} "
@@ -187,11 +209,10 @@ if __name__ == "__main__":
               + (f" max r_col=2^{L2(factors['r_col_max']):.2f}" if factors["r_col_max"] else ""))
         print("      " + "  ".join(f"{k}: max {m:.1f} union {u:.1f}" for k, (m, u) in per.items() if k != "output_decode"))
     print("\n=== Same calibration with the sign terminal read (the read of the reconstruction in the paper)")
-    for w in (16, 32, 64, 128, 256):
-        if w not in results:
-            continue
+    for w in widths:
         screen, cal, per, factors = calibrate(w, results[w], "sign")
         results[w]["calibrated_sign"] = {"screen": screen, "calibrated": cal, "per_stage": per}
         print(f"W{w:3d}: screen {screen:7.1f} -> calibrated {cal:7.1f}")
         print("      " + "  ".join(f"{k}: max {m:.1f} union {u:.1f}" for k, (m, u) in per.items() if k != "output_decode"))
-    (D / "analysis.json").write_text(json.dumps(results, indent=1, default=float) + "\n")
+    if not missing:
+        (D / "analysis-from-probes.json").write_text(json.dumps(results, indent=1, default=float) + "\n")
